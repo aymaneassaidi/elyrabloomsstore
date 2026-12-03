@@ -1,0 +1,1925 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ELYRA BLOOMS — Luxury Floral & Bespoke Gifts</title>
+    <meta name="description" content="Handcrafted luxury rose bouquets, illuminated hatboxes and bespoke gifts with same-day chilled delivery.">
+    <meta property="og:title" content="ELYRA BLOOMS — Luxury Floral & Bespoke Gifts">
+    <meta property="og:type" content="website">
+    <meta name="theme-color" content="#580E20">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 100 100%27><text y=%27.9em%27 font-size=%2790%27>🌹</text></svg>">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts: Cormorant Garamond, Great Vibes, Plus Jakarta Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Great+Vibes&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@0.469.0/dist/umd/lucide.min.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="font-sans antialiased selection:bg-burgundy selection:text-white">
+
+    <!-- Floating Ambient Rose Petals Container -->
+    <div id="petals-container" aria-hidden="true"></div>
+
+    <!-- 1. Top Announcement Bar -->
+    <div class="bg-[#580E20] text-white/95 text-[11px] sm:text-[13px] tracking-[0.14em] py-2 px-4 text-center font-light border-b border-gold/25 relative z-50">
+        <span class="inline-flex flex-wrap items-center justify-center gap-2">
+            <span class="text-blush-200 text-[10px]">♥</span>
+            <span>Made with love</span>
+            <span class="text-blush-200 text-[10px]">♥</span>
+            <span class="hidden sm:inline text-gold/60 mx-1">•</span>
+            <span class="hidden sm:inline text-gold-light/95">Free Same-Day Chilled Delivery on Luxury Orders</span>
+        </span>
+    </div>
+
+    <!-- 2. Navigation Header -->
+    <header class="sticky top-0 z-40 bg-[#FCE7EC]/85 backdrop-blur-md border-b border-gold/30 transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                
+                <!-- Brand Logo (Left - Preserved Exact Emblem) -->
+                <a href="#" class="flex items-center gap-3 group focus:outline-none">
+                    <!-- Custom Gold & Pink Rose Emblem SVG -->
+                    <div class="w-11 h-11 relative flex items-center justify-center transition-transform duration-500 group-hover:scale-105">
+                        <svg viewBox="0 0 64 64" class="w-full h-full drop-shadow-sm" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <defs>
+                                <linearGradient id="goldStem" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+                                    <stop offset="0%" stop-color="#9E7823"/>
+                                    <stop offset="50%" stop-color="#E5C567"/>
+                                    <stop offset="100%" stop-color="#8C6618"/>
+                                </linearGradient>
+                                <radialGradient id="rosePetalGrad" cx="50%" cy="40%" r="50%">
+                                    <stop offset="0%" stop-color="#FFD6E0"/>
+                                    <stop offset="65%" stop-color="#E07A94"/>
+                                    <stop offset="100%" stop-color="#9E334E"/>
+                                </radialGradient>
+                            </defs>
+                            <!-- Curved Golden Stem & Leaves -->
+                            <path d="M24 34C22 44 26 53 36 59" stroke="url(#goldStem)" stroke-width="2" stroke-linecap="round"/>
+                            <path d="M23 43C16 42 12 45 11 49C16 49 20 47 23 43Z" fill="url(#goldStem)"/>
+                            <path d="M27 49C33 47 38 49 40 53C35 54 30 52 27 49Z" fill="url(#goldStem)"/>
+                            <!-- Layered Rose Bloom -->
+                            <circle cx="26" cy="22" r="13" fill="url(#rosePetalGrad)"/>
+                            <path d="M26 12C20 12 16 17 17 22C18 27 23 30 28 29C33 28 36 23 35 18C34 14 30 12 26 12Z" stroke="#FFF0F3" stroke-width="1.1" stroke-opacity="0.75"/>
+                            <path d="M26 15C22 15 20 18 20.5 21.5C21 24.5 24 26.5 27.5 26C30.5 25.5 32.5 22.5 31.5 19.5C30.8 17 28.5 15 26 15Z" stroke="#FFF0F3" stroke-width="1.1" stroke-opacity="0.85"/>
+                            <path d="M25.5 18.5C24 18.5 23 19.8 23.5 21.2C24 22.5 25.8 23 27 22.2C28.2 21.4 28 19.5 26.5 19" stroke="#FFF0F3" stroke-width="1.2" stroke-linecap="round"/>
+                        </svg>
+                    </div>
+                    <div class="flex flex-col leading-none">
+                        <span class="font-serif text-2xl sm:text-[26px] font-semibold tracking-[0.14em] gold-text-gradient">ELYRA</span>
+                        <span class="text-[9px] sm:text-[10px] tracking-[0.38em] text-burgundy/80 font-medium mt-1 pl-0.5">BLOOMS</span>
+                    </div>
+                </a>
+
+                <!-- Center Navigation Links (Desktop) -->
+                <nav class="hidden lg:flex items-center gap-6 text-sm font-medium text-[#4A1523]">
+                    <a href="#" class="bg-burgundy text-white px-5 py-2 rounded-full shadow-sm hover:bg-burgundy-light transition-all">
+                        Home
+                    </a>
+                    
+                    <!-- Interactive Shop Dropdown -->
+                    <div class="relative group">
+                        <button class="flex items-center gap-1 py-2 hover:text-burgundy transition-colors focus:outline-none">
+                            <span>Shop</span>
+                            <i data-lucide="chevron-down" class="w-3.5 h-3.5 opacity-75 group-hover:rotate-180 transition-transform duration-200"></i>
+                        </button>
+                        <div class="absolute left-0 mt-1 w-56 rounded-2xl bg-[#FFF8FA]/95 backdrop-blur-xl shadow-luxury border border-gold/40 py-2 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 transform translate-y-1 group-hover:translate-y-0">
+                            <button onclick="filterCategory('Bouquets')" class="w-full text-left px-4 py-2 text-xs tracking-wide hover:bg-blush-100 hover:text-burgundy transition-colors flex items-center justify-between">
+                                <span>Luxury Rose Bouquets</span>
+                                <span class="text-gold-dark">✦</span>
+                            </button>
+                            <button onclick="filterCategory('Flower Boxes')" class="w-full text-left px-4 py-2 text-xs tracking-wide hover:bg-blush-100 hover:text-burgundy transition-colors flex items-center justify-between">
+                                <span>Illuminated Hatboxes</span>
+                                <span class="text-gold-dark">✦</span>
+                            </button>
+                            <button onclick="filterCategory('Gifts')" class="w-full text-left px-4 py-2 text-xs tracking-wide hover:bg-blush-100 hover:text-burgundy transition-colors flex items-center justify-between">
+                                <span>Bespoke Gifts & Keychains</span>
+                                <span class="text-gold-dark">✦</span>
+                            </button>
+                            <button onclick="filterCategory('All')" class="w-full text-left px-4 py-2 text-xs font-semibold text-burgundy border-t border-blush-200 mt-1 pt-2 hover:bg-blush-100">
+                                View All Creations
+                            </button>
+                        </div>
+                    </div>
+
+                    <a href="#occasions" class="hover:text-burgundy transition-colors flex items-center gap-1">
+                        <span>Occasions</span>
+                        <span class="text-[10px] bg-gold/25 text-burgundy px-1.5 py-0.5 rounded-full font-semibold">Eid</span>
+                    </a>
+                    <a href="#customizer" class="hover:text-burgundy transition-colors">Customizer</a>
+                    <a href="#reviews" class="hover:text-burgundy transition-colors">Reviews</a>
+                    <a href="#footer" class="hover:text-burgundy transition-colors">Contact</a>
+                </nav>
+
+                <!-- Right Utility Icons -->
+                <div class="flex items-center gap-2 sm:gap-3.5 text-[#4A1523]">
+                    <!-- Ambient Petals Toggle -->
+                    <button onclick="togglePetals()" id="petals-toggle-btn" title="Toggle Rose Petals" aria-label="Toggle Rose Petals" class="hidden sm:flex p-2 rounded-full bg-blush-100/80 border border-gold/30 hover:bg-blush-200/70 text-burgundy transition-colors">
+                        <i data-lucide="sparkles" class="w-4 h-4 stroke-[1.7]"></i>
+                    </button>
+
+                    <!-- Search Button -->
+                    <button onclick="toggleSearchModal()" aria-label="Search" class="p-2 rounded-full hover:bg-blush-200/60 hover:text-burgundy transition-colors">
+                        <i data-lucide="search" class="w-5 h-5 stroke-[1.6]"></i>
+                    </button>
+
+                    <!-- Account Modal Trigger -->
+                    <button onclick="toggleAccountModal()" aria-label="Account" class="p-2 rounded-full hover:bg-blush-200/60 hover:text-burgundy transition-colors">
+                        <i data-lucide="user" class="w-5 h-5 stroke-[1.6]"></i>
+                    </button>
+
+                    <!-- Wishlist Counter Button -->
+                    <button onclick="toggleWishlistDrawer()" aria-label="Wishlist" class="relative p-2 rounded-full hover:bg-blush-200/60 hover:text-burgundy transition-colors">
+                        <i data-lucide="heart" class="w-5 h-5 stroke-[1.6]"></i>
+                        <span id="wishlist-badge" class="absolute -top-0.5 -right-0.5 bg-gold-dark text-white text-[10px] font-semibold w-4 h-4 rounded-full flex items-center justify-center shadow-sm">
+                            0
+                        </span>
+                    </button>
+
+                    <!-- Shopping Bag Button -->
+                    <button onclick="toggleCartDrawer()" aria-label="Shopping Bag" class="relative p-2 rounded-full hover:bg-blush-200/60 hover:text-burgundy transition-colors">
+                        <i data-lucide="shopping-bag" class="w-5 h-5 stroke-[1.6]"></i>
+                        <span id="cart-badge" class="absolute -top-0.5 -right-0.5 bg-burgundy text-white text-[10px] font-semibold w-5 h-5 rounded-full flex items-center justify-center shadow-sm border border-blush-100">
+                            0
+                        </span>
+                    </button>
+
+                    <!-- Mobile Menu Toggle -->
+                    <button onclick="toggleMobileMenu()" aria-label="Open menu" class="lg:hidden p-2 rounded-full hover:bg-blush-200/60 text-burgundy">
+                        <i data-lucide="menu" class="w-5 h-5"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Dropdown Navigation -->
+        <div id="mobile-menu" class="hidden lg:hidden bg-[#FFF8FA] border-t border-gold/25 px-6 py-4 space-y-2.5 shadow-lg">
+            <a href="#" onclick="toggleMobileMenu()" class="block py-2 px-4 rounded-full bg-burgundy text-white text-sm font-medium text-center">Home</a>
+            <a href="#bestsellers" onclick="toggleMobileMenu()" class="block py-2 text-sm font-medium text-center hover:text-burgundy">Shop Best Sellers</a>
+            <a href="#occasions" onclick="toggleMobileMenu()" class="block py-2 text-sm font-medium text-center hover:text-burgundy">Occasions & Holidays (الأعياد)</a>
+            <a href="#customizer" onclick="toggleMobileMenu()" class="block py-2 text-sm font-medium text-center hover:text-burgundy">Custom Bouquet Studio</a>
+            <a href="#reviews" onclick="toggleMobileMenu()" class="block py-2 text-sm font-medium text-center hover:text-burgundy">Reviews</a>
+            <a href="#footer" onclick="toggleMobileMenu()" class="block py-2 text-sm font-medium text-center hover:text-burgundy">Contact</a>
+        </div>
+    </header>
+
+    <!-- 3. Hero Section (Luxury Floral Banner) -->
+    <section class="relative hero-silk-bg overflow-hidden pt-8 pb-28 sm:pt-12 sm:pb-32 lg:pb-36 border-b border-gold/20">
+        
+        <!-- Left Draped Deep Burgundy Velvet Fabric SVG Effect -->
+        <div class="absolute inset-y-0 left-0 w-44 sm:w-72 lg:w-96 pointer-events-none select-none overflow-hidden opacity-95">
+            <svg viewBox="0 0 400 700" class="w-full h-full object-cover" preserveAspectRatio="none">
+                <defs>
+                    <linearGradient id="velvetFold1" x1="0%" y1="0%" x2="100%" y2="20%">
+                        <stop offset="0%" stop-color="#380612"/>
+                        <stop offset="35%" stop-color="#6E1229"/>
+                        <stop offset="65%" stop-color="#450918"/>
+                        <stop offset="100%" stop-color="#7B1831"/>
+                    </linearGradient>
+                    <linearGradient id="velvetFold2" x1="0%" y1="10%" x2="100%" y2="80%">
+                        <stop offset="0%" stop-color="#4D0A1B"/>
+                        <stop offset="50%" stop-color="#8A1C37"/>
+                        <stop offset="100%" stop-color="#3B0613"/>
+                    </linearGradient>
+                </defs>
+                <!-- Silk/Velvet Draped Folds -->
+                <path d="M-20,0 L160,0 C140,180 210,360 360,560 L-20,560 Z" fill="url(#velvetFold1)"/>
+                <path d="M-20,0 L95,0 C75,210 155,390 285,560 L-20,560 Z" fill="url(#velvetFold2)" opacity="0.85"/>
+                <path d="M-20,120 C60,260 110,410 195,560 L-20,560 Z" fill="#2E040E" opacity="0.5"/>
+            </svg>
+        </div>
+
+        <!-- Soft Ambient Sunlight Rays Overlay -->
+        <div class="absolute inset-0 bg-gradient-to-tr from-transparent via-white/25 to-white/40 pointer-events-none"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid grid-cols-1 lg:grid-cols-12 items-center gap-8 lg:gap-4">
+                
+                <!-- Left Column: Golden Double-Ring Emblem with 3D Rose -->
+                <div class="lg:col-span-5 flex justify-center lg:justify-start relative">
+                    <div class="relative w-72 h-72 sm:w-80 sm:h-80 md:w-[350px] md:h-[350px] flex items-center justify-center">
+                        <!-- Outer & Inner Metallic Gold Rings -->
+                        <div class="absolute inset-2 rounded-full border-[2.5px] border-[#D4AF37] shadow-[0_10px_35px_rgba(184,134,11,0.28),inset_0_0_20px_rgba(255,255,255,0.7)]"></div>
+                        <div class="absolute inset-4 rounded-full border border-[#B8860B]/70"></div>
+                        
+                        <!-- Decorative Pink Rose & Golden Leaves SVG mounted on Top-Left of Ring -->
+                        <svg viewBox="0 0 320 320" class="absolute -inset-6 w-[calc(100%+48px)] h-[calc(100%+48px)] pointer-events-none drop-shadow-xl">
+                            <defs>
+                                <linearGradient id="heroGoldLeaf" x1="0%" y1="0%" x2="100%" y2="100%">
+                                    <stop offset="0%" stop-color="#F6E299"/>
+                                    <stop offset="45%" stop-color="#C99E42"/>
+                                    <stop offset="100%" stop-color="#7D5A14"/>
+                                </linearGradient>
+                                <radialGradient id="heroRoseOuter" cx="40%" cy="35%" r="60%">
+                                    <stop offset="0%" stop-color="#FFE5EC"/>
+                                    <stop offset="55%" stop-color="#F29CB3"/>
+                                    <stop offset="100%" stop-color="#B84B68"/>
+                                </radialGradient>
+                                <radialGradient id="heroRoseInner" cx="45%" cy="40%" r="55%">
+                                    <stop offset="0%" stop-color="#FFF0F4"/>
+                                    <stop offset="60%" stop-color="#E57A96"/>
+                                    <stop offset="100%" stop-color="#9E334E"/>
+                                </radialGradient>
+                            </defs>
+                            
+                            <!-- Flowing Golden Stem curving along left arc -->
+                            <path d="M88,118 C68,175 82,245 142,282" stroke="url(#heroGoldLeaf)" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+                            <path d="M115,258 C132,272 152,262 146,246 C141,234 126,242 132,253" stroke="url(#heroGoldLeaf)" stroke-width="2" fill="none"/>
+
+                            <!-- Sculpted Metallic Gold Leaves -->
+                            <path d="M78,152 C48,144 30,152 24,166 C44,172 64,166 78,152 Z" fill="url(#heroGoldLeaf)"/>
+                            <path d="M77,192 C46,194 31,208 28,224 C48,224 66,212 77,192 Z" fill="url(#heroGoldLeaf)"/>
+                            <path d="M92,232 C66,242 56,258 58,274 C76,268 88,252 92,232 Z" fill="url(#heroGoldLeaf)"/>
+                            <path d="M92,168 C112,155 130,158 140,168 C124,176 106,176 92,168 Z" fill="url(#heroGoldLeaf)"/>
+
+                            <!-- Lush 3D-Styled Pink Rose Head -->
+                            <g transform="translate(88, 76)">
+                                <circle cx="0" cy="0" r="44" fill="url(#heroRoseOuter)"/>
+                                <!-- Outer Petals -->
+                                <path d="M-36,-10 C-44,-28 -18,-46 0,-42 C22,-46 44,-26 36,-6 C44,16 24,40 0,38 C-24,40 -44,16 -36,-10 Z" fill="url(#heroRoseOuter)" stroke="#FFE8EE" stroke-width="1"/>
+                                <!-- Mid Petals -->
+                                <path d="M-24,-6 C-28,-22 -10,-32 2,-28 C18,-30 30,-16 24,0 C28,16 14,28 -2,26 C-18,28 -28,14 -24,-6 Z" fill="url(#heroRoseInner)" stroke="#FFF2F5" stroke-width="1.2"/>
+                                <!-- Inner Spiral Core -->
+                                <path d="M-12,-4 C-14,-14 -2,-20 6,-15 C14,-10 14,4 4,10 C-6,14 -16,6 -12,-4 Z" fill="#D96885" stroke="#FFF5F7" stroke-width="1.2"/>
+                                <path d="M-4,-3 C-4,-8 3,-10 6,-6 C9,-2 5,4 0,4 C-4,4 -6,0 -4,-3 Z" fill="#B54461" stroke="#FFF5F7" stroke-width="1"/>
+                            </g>
+                        </svg>
+
+                        <!-- Center Emblem Typography -->
+                        <div class="text-center z-10 pl-8 pt-6 select-none">
+                            <h2 class="font-serif text-4xl sm:text-[42px] font-bold tracking-[0.12em] gold-text-gradient drop-shadow-sm">
+                                ELYRA
+                            </h2>
+                            <p class="text-xs sm:text-sm tracking-[0.42em] text-burgundy/85 font-semibold mt-1">
+                                BLOOMS
+                            </p>
+                            <!-- Small 3D Gold Heart -->
+                            <div class="mt-3 flex justify-center">
+                                <span class="inline-block text-lg gold-text-gradient drop-shadow">♥</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Center Column: Editorial Calligraphic Headline & CTA -->
+                <div class="lg:col-span-4 text-center z-10 px-2">
+                    <p id="hero-kicker" class="text-[11px] sm:text-xs tracking-[0.28em] uppercase text-burgundy/80 font-medium mb-2 transition-opacity duration-500">
+                        MORE THAN FLOWERS...
+                    </p>
+                    <h1 id="hero-title" class="font-script text-6xl sm:text-7xl xl:text-[82px] text-burgundy leading-[1.05] drop-shadow-sm my-1 transition-all duration-500">
+                        A Feeling <span class="font-serif font-light text-4xl sm:text-5xl align-middle text-burgundy/85">♡</span>
+                    </h1>
+                    <p id="hero-subtitle" class="text-xs sm:text-[13px] text-[#5C2433] tracking-wide font-normal mt-3 mb-7">
+                        Handmade Bouquets <span class="mx-1.5 text-gold-dark">•</span> Luxury Gifts <span class="mx-1.5 text-gold-dark">•</span> Special Moments
+                    </p>
+                    
+                    <a href="#bestsellers" class="inline-flex items-center gap-2.5 bg-burgundy hover:bg-burgundy-light text-white text-sm font-medium px-8 py-3.5 rounded-full shadow-[0_10px_25px_rgba(100,18,38,0.32)] hover:shadow-[0_14px_30px_rgba(100,18,38,0.45)] transform hover:-translate-y-0.5 transition-all duration-300 group">
+                        <span>Shop Now</span>
+                        <i data-lucide="arrow-right" class="w-4 h-4 transition-transform duration-300 group-hover:translate-x-1"></i>
+                    </a>
+                </div>
+
+                <!-- Right Column: Luxury Wrapped Rose Bouquet Showcase -->
+                <div class="lg:col-span-3 flex justify-center lg:justify-end relative">
+                    <div class="relative w-64 sm:w-72 lg:w-full max-w-[300px] group">
+                        <!-- Soft Radial Glow Behind Bouquet -->
+                        <div class="absolute -inset-3 bg-gradient-to-tr from-blush-300/40 via-white/60 to-gold-light/30 rounded-[2.5rem] blur-xl"></div>
+                        
+                        <div class="relative rounded-[2rem] overflow-hidden border border-gold/40 shadow-luxury bg-blush-100 aspect-[4/5]">
+                            <img 
+                                src="https://images.unsplash.com/photo-1582794543139-8ac9cb0f7b11?auto=format&fit=crop&w=900&q=90" 
+                                alt="Luxury Blush Pink Rose Bouquet with Silk Ribbon"
+                                onerror="this.src='https://placehold.co/600x750/F8D0DA/641226?text=Elyra+Signature+Bouquet'"
+                                class="w-full h-full object-cover object-center transform group-hover:scale-105 transition-transform duration-700"
+                            >
+                            <!-- Subtle Satin Ribbon Accent -->
+                            <div class="absolute inset-0 bg-gradient-to-t from-burgundy-deep/25 via-transparent to-transparent pointer-events-none"></div>
+                            <!-- Signature Brand Hang-Tag Overlay -->
+                            <div class="absolute bottom-5 right-5 bg-[#FCE7EC]/95 backdrop-blur-md border border-gold/70 px-3.5 py-2.5 rounded-lg shadow-md transform -rotate-6 text-center">
+                                <p class="font-serif text-xs font-bold tracking-[0.15em] text-burgundy">ELYRA</p>
+                                <p class="text-[7px] tracking-[0.3em] text-burgundy/75 uppercase">BLOOMS</p>
+                                <span class="text-[10px] text-burgundy block mt-0.5">♡</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Bottom Center Interactive Slider Dots -->
+            <div class="flex items-center justify-center gap-2.5 mt-10">
+                <button onclick="setHeroSlide(0)" aria-label="Slide 1" class="hero-dot w-2.5 h-2.5 rounded-full bg-burgundy transition-all duration-300 scale-110"></button>
+                <button onclick="setHeroSlide(1)" aria-label="Slide 2" class="hero-dot w-2.5 h-2.5 rounded-full bg-burgundy/25 hover:bg-burgundy/50 transition-all duration-300"></button>
+                <button onclick="setHeroSlide(2)" aria-label="Slide 3" class="hero-dot w-2.5 h-2.5 rounded-full bg-burgundy/25 hover:bg-burgundy/50 transition-all duration-300"></button>
+                <button onclick="setHeroSlide(3)" aria-label="Slide 4" class="hero-dot w-2.5 h-2.5 rounded-full bg-burgundy/25 hover:bg-burgundy/50 transition-all duration-300"></button>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. Floating Category Pill Bar (Overlapping Hero Bottom) -->
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 -mt-16 sm:-mt-20 relative z-30">
+        <div class="glass-capsule rounded-[2.25rem] sm:rounded-full py-5 px-4 sm:px-10 shadow-luxury relative">
+            
+            <!-- Decorative Tiny Gold Hearts on Left & Right Ends -->
+            <span class="hidden sm:inline-block absolute left-4 top-1/2 -translate-y-1/2 gold-text-gradient text-sm">♥</span>
+            <span class="hidden sm:inline-block absolute right-4 top-1/2 -translate-y-1/2 gold-text-gradient text-sm">♥</span>
+
+            <div class="grid grid-cols-4 sm:grid-cols-7 gap-3 sm:gap-4 items-center justify-items-center">
+                
+                <!-- Category 1: Bouquets -->
+                <button onclick="filterCategory('Bouquets')" class="category-btn group flex flex-col items-center gap-2 focus:outline-none" data-cat="Bouquets">
+                    <div class="w-14 h-14 sm:w-16 sm:h-16 rounded-full bg-gradient-to-b from-[#FFDCE5] to-[#F4B8C8] border border-gold/60 shadow-medallion flex items-center justify-center group-hover:scale-105 group-hover:border-burgundy transition-all duration-300">
+                        <i data-lucide="flower-2" class="w-6 h-6 text-burgundy stroke-[1.5]"></i>
+                    </div>
+                    <span class="text-[11px] sm:text-xs font-medium text-[#4A1523] group-hover:text-burgundy transition-colors">Bouquets</span>
+                </button>
+
+                <!-- Category 2: Gifts -->
+                <button onclick="filterCategory('Gifts')" class="category-btn group flex flex-col items-center gap-2 focus:outline-none" data-cat="Gifts">
+                    <div class="w-14 h-14 sm:w-16 sm:h-16 rounded-full bg-gradient-to-b from-[#FFDCE5] to-[#F4B8C8] border border-gold/60 shadow-medallion flex items-center justify-center group-hover:scale-105 group-hover:border-burgundy transition-all duration-300">
+                        <i data-lucide="gift" class="w-6 h-6 text-burgundy stroke-[1.5]"></i>
+                    </div>
+                    <span class="text-[11px] sm:text-xs font-medium text-[#4A1523] group-hover:text-burgundy transition-colors">Gifts</span>
+                </button>
+
+                <!-- Category 3: Reviews -->
+                <a href="#reviews" class="group flex flex-col items-center gap-2 focus:outline-none">
+                    <div class="w-14 h-14 sm:w-16 sm:h-16 rounded-full bg-gradient-to-b from-[#FFDCE5] to-[#F4B8C8] border border-gold/60 shadow-medallion flex items-center justify-center group-hover:scale-105 group-hover:border-burgundy transition-all duration-300">
+                        <i data-lucide="heart" class="w-6 h-6 text-burgundy stroke-[1.5]"></i>
+                    </div>
+                    <span class="text-[11px] sm:text-xs font-medium text-[#4A1523] group-hover:text-burgundy transition-colors">Reviews</span>
+                </a>
+
+                <!-- Category 4: Flower Boxes -->
+                <button onclick="filterCategory('Flower Boxes')" class="category-btn group flex flex-col items-center gap-2 focus:outline-none" data-cat="Flower Boxes">
+                    <div class="w-14 h-14 sm:w-16 sm:h-16 rounded-full bg-gradient-to-b from-[#FFDCE5] to-[#F4B8C8] border border-gold/60 shadow-medallion flex items-center justify-center group-hover:scale-105 group-hover:border-burgundy transition-all duration-300">
+                        <i data-lucide="package-open" class="w-6 h-6 text-burgundy stroke-[1.5]"></i>
+                    </div>
+                    <span class="text-[11px] sm:text-xs font-medium text-[#4A1523] group-hover:text-burgundy transition-colors whitespace-nowrap">Flower Boxes</span>
+                </button>
+
+                <!-- Category 5: Keychains -->
+                <button onclick="filterCategory('Keychains')" class="category-btn group flex flex-col items-center gap-2 focus:outline-none" data-cat="Keychains">
+                    <div class="w-14 h-14 sm:w-16 sm:h-16 rounded-full bg-gradient-to-b from-[#FFDCE5] to-[#F4B8C8] border border-gold/60 shadow-medallion flex items-center justify-center group-hover:scale-105 group-hover:border-burgundy transition-all duration-300">
+                        <i data-lucide="key-round" class="w-6 h-6 text-burgundy stroke-[1.5]"></i>
+                    </div>
+                    <span class="text-[11px] sm:text-xs font-medium text-[#4A1523] group-hover:text-burgundy transition-colors">Keychains</span>
+                </button>
+
+                <!-- Category 6: Personalized -->
+                <a href="#customizer" class="group flex flex-col items-center gap-2 focus:outline-none">
+                    <div class="w-14 h-14 sm:w-16 sm:h-16 rounded-full bg-gradient-to-b from-[#FFDCE5] to-[#F4B8C8] border border-gold/60 shadow-medallion flex items-center justify-center group-hover:scale-105 group-hover:border-burgundy transition-all duration-300">
+                        <i data-lucide="gem" class="w-6 h-6 text-burgundy stroke-[1.5]"></i>
+                    </div>
+                    <span class="text-[11px] sm:text-xs font-medium text-[#4A1523] group-hover:text-burgundy transition-colors">Personalized</span>
+                </a>
+
+                <!-- Category 7: Offers -->
+                <a href="#occasions" class="col-span-2 sm:col-span-1 group flex flex-col items-center gap-2 focus:outline-none">
+                    <div class="w-14 h-14 sm:w-16 sm:h-16 rounded-full bg-gradient-to-b from-[#FFDCE5] to-[#F4B8C8] border border-gold/60 shadow-medallion flex items-center justify-center group-hover:scale-105 group-hover:border-burgundy transition-all duration-300">
+                        <i data-lucide="tag" class="w-6 h-6 text-burgundy stroke-[1.5]"></i>
+                    </div>
+                    <span class="text-[11px] sm:text-xs font-medium text-[#4A1523] group-hover:text-burgundy transition-colors">Offers</span>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- 5. Our Best Sellers Section -->
+    <section id="bestsellers" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-14 pb-10">
+        <!-- Decorative Horizontal Rule & Title -->
+        <div class="flex items-center justify-center gap-4 sm:gap-6 mb-6">
+            <div class="h-[1px] w-14 sm:w-32 bg-gradient-to-r from-transparent via-gold to-gold-dark"></div>
+            <h2 class="font-serif text-3xl sm:text-[38px] font-semibold text-[#3A121C] tracking-wide flex items-center gap-2.5">
+                <span>Our Best Sellers</span>
+                <span class="text-burgundy font-light text-2xl sm:text-3xl">♡</span>
+            </h2>
+            <div class="h-[1px] w-14 sm:w-32 bg-gradient-to-l from-transparent via-gold to-gold-dark"></div>
+        </div>
+
+        <!-- Active Filter Indicator & Category Pills -->
+        <div id="filter-bar" class="flex flex-wrap items-center justify-center gap-2 mb-8">
+            <button onclick="filterCategory('All')" class="filter-pill px-4 py-1.5 rounded-full text-xs font-medium bg-burgundy text-white border border-burgundy transition-all" data-pill="All">All Creations</button>
+            <button onclick="filterCategory('Bouquets')" class="filter-pill px-4 py-1.5 rounded-full text-xs font-medium bg-blush-100 text-burgundy border border-gold/40 hover:bg-blush-200 transition-all" data-pill="Bouquets">Bouquets</button>
+            <button onclick="filterCategory('Flower Boxes')" class="filter-pill px-4 py-1.5 rounded-full text-xs font-medium bg-blush-100 text-burgundy border border-gold/40 hover:bg-blush-200 transition-all" data-pill="Flower Boxes">Flower Boxes</button>
+            <button onclick="filterCategory('Gifts')" class="filter-pill px-4 py-1.5 rounded-full text-xs font-medium bg-blush-100 text-burgundy border border-gold/40 hover:bg-blush-200 transition-all" data-pill="Gifts">Gift Sets</button>
+            <button onclick="filterCategory('Keychains')" class="filter-pill px-4 py-1.5 rounded-full text-xs font-medium bg-blush-100 text-burgundy border border-gold/40 hover:bg-blush-200 transition-all" data-pill="Keychains">Resin Keychains</button>
+        </div>
+
+        <!-- Luxury Product Grid -->
+        <div id="products-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-7 sm:gap-8">
+            <!-- Products are dynamically rendered by JS for clean filtering & interactivity -->
+        </div>
+
+    </section>
+
+    <!-- 5B. NEW SECTION: Occasions & Holidays (الأعياد والمناسبات) -->
+    <section id="occasions" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+        <div class="rounded-[2.5rem] bg-gradient-to-br from-[#FCE7EC] via-[#FFF8FA] to-[#F8D0DA]/75 border border-gold/45 p-6 sm:p-10 lg:p-12 shadow-luxury relative overflow-hidden">
+            <!-- Subtle Gold Corner Accent -->
+            <div class="absolute -top-16 -right-16 w-48 h-48 rounded-full bg-gold/10 blur-2xl pointer-events-none"></div>
+
+            <div class="text-center max-w-2xl mx-auto mb-8">
+                <span class="text-[11px] uppercase tracking-[0.28em] text-gold-dark font-semibold">Curated For Every Milestone</span>
+                <h2 class="font-serif text-3xl sm:text-4xl font-semibold text-[#3A121C] mt-1">
+                    Occasions & Holidays <span class="font-script text-4xl text-burgundy ml-1">Celebrations</span>
+                </h2>
+                <p class="text-xs sm:text-sm text-[#5C2433] mt-2">
+                    Select an occasion to discover bespoke floral bundles with complimentary gold-embossed greeting cards and exclusive bundle savings.
+                </p>
+            </div>
+
+            <!-- Interactive Occasion Selector Tabs -->
+            <div class="flex flex-wrap items-center justify-center gap-2.5 sm:gap-3 mb-8" id="occasion-tabs">
+                <button onclick="selectOccasion('eid')" data-occ="eid" class="occ-tab px-5 py-2.5 rounded-full text-xs sm:text-sm font-medium bg-burgundy text-white shadow-md border border-gold/40 transition-all flex items-center gap-2">
+                    <span>🌙</span>
+                    <span>Eid & Holidays (الأعياد)</span>
+                </button>
+                <button onclick="selectOccasion('anniversary')" data-occ="anniversary" class="occ-tab px-5 py-2.5 rounded-full text-xs sm:text-sm font-medium bg-white/80 text-[#4A1523] hover:bg-blush-100 border border-gold/35 transition-all flex items-center gap-2">
+                    <span>♥</span>
+                    <span>Romantic & Anniversary</span>
+                </button>
+                <button onclick="selectOccasion('birthday')" data-occ="birthday" class="occ-tab px-5 py-2.5 rounded-full text-xs sm:text-sm font-medium bg-white/80 text-[#4A1523] hover:bg-blush-100 border border-gold/35 transition-all flex items-center gap-2">
+                    <span>🎂</span>
+                    <span>Birthday Surprises</span>
+                </button>
+                <button onclick="selectOccasion('wedding')" data-occ="wedding" class="occ-tab px-5 py-2.5 rounded-full text-xs sm:text-sm font-medium bg-white/80 text-[#4A1523] hover:bg-blush-100 border border-gold/35 transition-all flex items-center gap-2">
+                    <span>💍</span>
+                    <span>Weddings & Bridal</span>
+                </button>
+                <button onclick="selectOccasion('graduation')" data-occ="graduation" class="occ-tab px-5 py-2.5 rounded-full text-xs sm:text-sm font-medium bg-white/80 text-[#4A1523] hover:bg-blush-100 border border-gold/35 transition-all flex items-center gap-2">
+                    <span>🎓</span>
+                    <span>Graduation & Success</span>
+                </button>
+            </div>
+
+            <!-- Dynamic Occasion Showcase Card -->
+            <div id="occasion-showcase" class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center bg-white/85 backdrop-blur-md rounded-3xl p-6 sm:p-8 border border-gold/40 shadow-sm">
+                <!-- Populated via JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- 5C. NEW SECTION: Interactive Bouquet & Gift Customizer Studio -->
+    <section id="customizer" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+        <div class="flex items-center justify-center gap-4 sm:gap-6 mb-3">
+            <div class="h-[1px] w-12 sm:w-28 bg-gradient-to-r from-transparent via-gold to-gold-dark"></div>
+            <span class="text-[11px] uppercase tracking-[0.28em] text-gold-dark font-semibold">Bespoke Atelier</span>
+            <div class="h-[1px] w-12 sm:w-28 bg-gradient-to-l from-transparent via-gold to-gold-dark"></div>
+        </div>
+        <h2 class="font-serif text-3xl sm:text-4xl font-semibold text-center text-[#3A121C] mb-8">
+            Design Your Signature Bouquet <span class="text-burgundy">♡</span>
+        </h2>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch">
+            <!-- Left: Live Visual Preview & Summary -->
+            <div class="lg:col-span-5 rounded-3xl bg-gradient-to-b from-[#FCE7EC] to-[#F8D0DA]/80 border border-gold/50 p-6 sm:p-8 flex flex-col justify-between shadow-luxury relative overflow-hidden">
+                <div class="relative rounded-2xl overflow-hidden aspect-[4/4.2] border border-gold/50 shadow-md bg-white">
+                    <img id="custom-preview-img" src="https://images.unsplash.com/photo-1582794543139-8ac9cb0f7b11?auto=format&fit=crop&w=800&q=85" alt="Custom Bouquet Preview" class="w-full h-full object-cover transition-all duration-500">
+                    <div id="custom-lights-overlay" class="hidden absolute inset-0 bg-amber-300/15 pointer-events-none">
+                        <span class="fairy-dot absolute top-1/4 left-1/3 w-2.5 h-2.5 rounded-full bg-amber-200 shadow-[0_0_15px_5px_rgba(253,230,138,0.95)]"></span>
+                        <span class="fairy-dot absolute top-1/2 right-1/4 w-2 h-2 rounded-full bg-amber-100 shadow-[0_0_12px_4px_rgba(253,230,138,0.9)]" style="animation-delay:0.8s"></span>
+                        <span class="fairy-dot absolute bottom-1/3 left-1/4 w-2 h-2 rounded-full bg-amber-200 shadow-[0_0_12px_4px_rgba(253,230,138,0.9)]" style="animation-delay:1.5s"></span>
+                    </div>
+                    <!-- Live Hang Tag -->
+                    <div class="absolute bottom-4 right-4 bg-[#FFF8FA]/95 backdrop-blur-md border border-gold/70 px-3.5 py-2 rounded-xl shadow-md text-center">
+                        <p class="font-serif text-[11px] font-bold tracking-[0.15em] text-burgundy">ELYRA BLOOMS</p>
+                        <p id="custom-tag-wrap" class="text-[9px] text-gold-dark font-medium mt-0.5">Burgundy Silk Wrap</p>
+                    </div>
+                </div>
+
+                <div class="mt-6 space-y-2 text-center">
+                    <p id="custom-summary-title" class="font-serif text-xl font-bold text-[#3A121C]">Blush Pink Roses • 24 Stems</p>
+                    <p id="custom-summary-addons" class="text-xs text-burgundy/80">Wrap: Burgundy Silk • No Extra Add-ons</p>
+                    <div class="pt-2">
+                        <span class="text-xs uppercase tracking-widest text-burgundy/70 block">Bespoke Total</span>
+                        <span id="custom-total-price" class="font-serif text-3xl font-bold text-burgundy">$95.00</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right: Step-by-Step Customization Controls -->
+            <div class="lg:col-span-7 rounded-3xl bg-white/90 backdrop-blur-md border border-gold/40 p-6 sm:p-8 shadow-luxury space-y-6">
+                
+                <!-- Step 1: Rose Palette -->
+                <div>
+                    <label class="block text-xs font-bold uppercase tracking-[0.18em] text-burgundy mb-3">1. Select Rose Palette</label>
+                    <div class="grid grid-cols-2 sm:grid-cols-4 gap-3" id="custom-color-options">
+                        <button type="button" onclick="updateCustomOption(this, 'color', 'Blush Pink', 0, 'https://images.unsplash.com/photo-1582794543139-8ac9cb0f7b11?auto=format&fit=crop&w=800&q=85')" class="custom-color-btn active-custom p-3 rounded-2xl border-2 border-burgundy bg-blush-100/70 text-center transition-all">
+                            <span class="w-6 h-6 rounded-full bg-[#F49EB4] border border-white shadow-sm mx-auto block mb-1.5"></span>
+                            <span class="text-xs font-semibold text-[#3A121C] block">Blush Pink</span>
+                            <span class="text-[10px] text-burgundy/70">Included</span>
+                        </button>
+                        <button type="button" onclick="updateCustomOption(this, 'color', 'Royal Red', 10, 'https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=800&q=85')" class="custom-color-btn p-3 rounded-2xl border border-gold/35 bg-blush-50/60 hover:border-burgundy/50 text-center transition-all">
+                            <span class="w-6 h-6 rounded-full bg-[#8B112B] border border-white shadow-sm mx-auto block mb-1.5"></span>
+                            <span class="text-xs font-semibold text-[#3A121C] block">Royal Red</span>
+                            <span class="text-[10px] text-gold-dark">+$10.00</span>
+                        </button>
+                        <button type="button" onclick="updateCustomOption(this, 'color', 'Champagne White', 12, 'https://images.unsplash.com/photo-1526047932273-341f2a7631f9?auto=format&fit=crop&w=800&q=85')" class="custom-color-btn p-3 rounded-2xl border border-gold/35 bg-blush-50/60 hover:border-burgundy/50 text-center transition-all">
+                            <span class="w-6 h-6 rounded-full bg-[#FAF3E8] border border-gold/40 shadow-sm mx-auto block mb-1.5"></span>
+                            <span class="text-xs font-semibold text-[#3A121C] block">Champagne</span>
+                            <span class="text-[10px] text-gold-dark">+$12.00</span>
+                        </button>
+                        <button type="button" onclick="updateCustomOption(this, 'color', 'Pastel Lavender', 15, 'https://images.unsplash.com/photo-1563241527-3004b7be0ffd?auto=format&fit=crop&w=800&q=85')" class="custom-color-btn p-3 rounded-2xl border border-gold/35 bg-blush-50/60 hover:border-burgundy/50 text-center transition-all">
+                            <span class="w-6 h-6 rounded-full bg-[#D7B9E8] border border-white shadow-sm mx-auto block mb-1.5"></span>
+                            <span class="text-xs font-semibold text-[#3A121C] block">Lavender</span>
+                            <span class="text-[10px] text-gold-dark">+$15.00</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Step 2: Couture Wrapping Style -->
+                <div>
+                    <label class="block text-xs font-bold uppercase tracking-[0.18em] text-burgundy mb-3">2. Choose Couture Wrapping</label>
+                    <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+                        <button type="button" onclick="updateCustomOption(this, 'wrap', 'Burgundy Silk', 0)" class="custom-wrap-btn p-3 rounded-2xl border-2 border-burgundy bg-blush-100/70 text-left transition-all">
+                            <p class="text-xs font-semibold text-[#3A121C]">Burgundy Silk</p>
+                            <p class="text-[10px] text-burgundy/75">Signature satin bow • Free</p>
+                        </button>
+                        <button type="button" onclick="updateCustomOption(this, 'wrap', 'Blush Matte', 5)" class="custom-wrap-btn p-3 rounded-2xl border border-gold/35 bg-blush-50/60 hover:border-burgundy/50 text-left transition-all">
+                            <p class="text-xs font-semibold text-[#3A121C]">Blush Matte Pearl</p>
+                            <p class="text-[10px] text-gold-dark">Waterproof couture • +$5.00</p>
+                        </button>
+                        <button type="button" onclick="updateCustomOption(this, 'wrap', 'Gold Foil Hatbox', 20)" class="custom-wrap-btn p-3 rounded-2xl border border-gold/35 bg-blush-50/60 hover:border-burgundy/50 text-left transition-all">
+                            <p class="text-xs font-semibold text-[#3A121C]">Gold Foil Hatbox</p>
+                            <p class="text-[10px] text-gold-dark">Keepsake round box • +$20.00</p>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Step 3: Luxury Gift Add-ons -->
+                <div>
+                    <label class="block text-xs font-bold uppercase tracking-[0.18em] text-burgundy mb-3">3. Luxury Gift Add-Ons</label>
+                    <div class="grid grid-cols-2 gap-3">
+                        <label class="flex items-center justify-between p-3 rounded-2xl border border-gold/35 bg-blush-50/50 cursor-pointer hover:bg-blush-100/60 transition-colors">
+                            <span class="flex items-center gap-2 text-xs font-medium text-[#3A121C]">
+                                <input type="checkbox" onchange="toggleCustomAddon('Warm Fairy Lights', 8, this.checked)" class="accent-burgundy rounded">
+                                <span>✨ Fairy Lights</span>
+                            </span>
+                            <span class="text-[11px] font-semibold text-gold-dark">+$8</span>
+                        </label>
+                        <label class="flex items-center justify-between p-3 rounded-2xl border border-gold/35 bg-blush-50/50 cursor-pointer hover:bg-blush-100/60 transition-colors">
+                            <span class="flex items-center gap-2 text-xs font-medium text-[#3A121C]">
+                                <input type="checkbox" onchange="toggleCustomAddon('Artisan Truffle Box', 22, this.checked)" class="accent-burgundy rounded">
+                                <span>🍫 Truffle Box</span>
+                            </span>
+                            <span class="text-[11px] font-semibold text-gold-dark">+$22</span>
+                        </label>
+                        <label class="flex items-center justify-between p-3 rounded-2xl border border-gold/35 bg-blush-50/50 cursor-pointer hover:bg-blush-100/60 transition-colors">
+                            <span class="flex items-center gap-2 text-xs font-medium text-[#3A121C]">
+                                <input type="checkbox" onchange="toggleCustomAddon('Gold Rose Keychain', 15, this.checked)" class="accent-burgundy rounded">
+                                <span>🔑 Gold Keychain</span>
+                            </span>
+                            <span class="text-[11px] font-semibold text-gold-dark">+$15</span>
+                        </label>
+                        <label class="flex items-center justify-between p-3 rounded-2xl border border-gold/35 bg-blush-50/50 cursor-pointer hover:bg-blush-100/60 transition-colors">
+                            <span class="flex items-center gap-2 text-xs font-medium text-[#3A121C]">
+                                <input type="checkbox" onchange="toggleCustomAddon('Damask Rose Candle', 18, this.checked)" class="accent-burgundy rounded">
+                                <span>🕯️ Rose Candle</span>
+                            </span>
+                            <span class="text-[11px] font-semibold text-gold-dark">+$18</span>
+                        </label>
+                    </div>
+                </div>
+
+                <!-- Step 4: Wax-Sealed Message & Add to Bag -->
+                <div class="pt-1">
+                    <input type="text" id="custom-card-msg" placeholder="Write your complimentary wax-sealed card message..." class="w-full px-4 py-3 rounded-2xl bg-blush-50 border border-gold/40 text-xs focus:outline-none focus:border-burgundy mb-4">
+                    <button type="button" onclick="addCustomBouquetToCart()" class="w-full py-3.5 rounded-full bg-burgundy hover:bg-burgundy-light text-white font-medium text-sm tracking-wide shadow-lg hover:shadow-xl transition-all flex items-center justify-center gap-2">
+                        <span>Add Bespoke Creation to Bag</span>
+                        <span>♡</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Editorial Reviews & Brand Story Strip -->
+    <section id="reviews" class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-6">
+        <div class="rounded-3xl bg-gradient-to-r from-[#FCE7EC]/75 via-[#FFF8FA] to-[#FCE7EC]/75 border border-gold/35 p-6 sm:p-8 text-center shadow-sm">
+            <div class="flex justify-center gap-1 text-gold-dark text-sm mb-2">
+                <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+            </div>
+            <p class="font-serif italic text-lg sm:text-xl text-[#4A1523] max-w-2xl mx-auto">
+                “The Luminous Pearl Hatbox arrived smelling heavenly with the softest fairy lights glowing inside, and splitting the payment with Tabby was effortless. Truly unforgettable!”
+            </p>
+            <p class="text-xs uppercase tracking-[0.22em] text-burgundy/75 mt-3 font-medium">
+                — Camille Laurent, Verified Collector
+            </p>
+        </div>
+    </section>
+
+    <!-- 6. Trust Badges & Social Strip -->
+    <section id="story" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-8 pb-4">
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-12 gap-4 sm:gap-5 items-stretch">
+            
+            <!-- Badge 1: Premium Quality -->
+            <div class="lg:col-span-3 trust-card rounded-2xl p-5 flex flex-col items-center justify-center text-center">
+                <div class="w-10 h-10 rounded-full bg-blush-100 border border-gold/40 flex items-center justify-center mb-2.5 text-burgundy">
+                    <i data-lucide="gem" class="w-5 h-5 stroke-[1.6]"></i>
+                </div>
+                <h3 class="text-sm font-semibold text-[#3A121C] tracking-wide">Premium Quality</h3>
+                <p class="text-[11px] text-burgundy/70 mt-0.5">Hand-selected Ecuadorian roses</p>
+            </div>
+
+            <!-- Badge 2: Made with Love -->
+            <div class="lg:col-span-3 trust-card rounded-2xl p-5 flex flex-col items-center justify-center text-center">
+                <div class="w-10 h-10 rounded-full bg-blush-100 border border-gold/40 flex items-center justify-center mb-2.5 text-burgundy">
+                    <i data-lucide="heart-handshake" class="w-5 h-5 stroke-[1.6]"></i>
+                </div>
+                <h3 class="text-sm font-semibold text-[#3A121C] tracking-wide">Made with Love</h3>
+                <p class="text-[11px] text-burgundy/70 mt-0.5">Artisanal bespoke arrangements</p>
+            </div>
+
+            <!-- Badge 3: Fast & Secure Service -->
+            <div class="lg:col-span-3 trust-card rounded-2xl p-5 flex flex-col items-center justify-center text-center">
+                <div class="w-10 h-10 rounded-full bg-blush-100 border border-gold/40 flex items-center justify-center mb-2.5 text-burgundy">
+                    <i data-lucide="truck" class="w-5 h-5 stroke-[1.6]"></i>
+                </div>
+                <h3 class="text-sm font-semibold text-[#3A121C] tracking-wide">Fast & Secure Service</h3>
+                <p class="text-[11px] text-burgundy/70 mt-0.5">White-glove chilled delivery</p>
+            </div>
+
+            <!-- Badge 4: Wider Social Card -->
+            <a href="#footer" class="lg:col-span-3 trust-card rounded-2xl p-5 flex flex-col items-center justify-center text-center group">
+                <span class="text-xs uppercase tracking-[0.18em] text-burgundy/80 font-medium mb-1.5">Follow Our Journey</span>
+                <div class="flex items-center gap-2 text-[#3A121C] group-hover:text-burgundy transition-colors">
+                    <i data-lucide="instagram" class="w-5 h-5 stroke-[1.7] text-burgundy"></i>
+                    <span class="font-semibold text-sm tracking-wide">@elyra.blooms</span>
+                    <span class="text-blush-400 text-sm">♥</span>
+                </div>
+            </a>
+
+        </div>
+    </section>
+
+    <!-- 6B. NEW SECTION: Advanced Payment Methods & Checkout Features Showcase -->
+    <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+        <div class="rounded-3xl bg-white/85 backdrop-blur-md border border-gold/40 p-6 sm:p-8 shadow-sm">
+            <div class="flex flex-col lg:flex-row items-center justify-between gap-6">
+                <div class="text-center lg:text-left">
+                    <div class="inline-flex items-center gap-2 text-[11px] uppercase tracking-[0.2em] text-gold-dark font-semibold mb-1">
+                        <i data-lucide="shield-check" class="w-4 h-4 text-burgundy"></i>
+                        <span>Flexible & 256-Bit Encrypted Payments</span>
+                    </div>
+                    <h3 class="font-serif text-2xl font-semibold text-[#3A121C]">Seamless Luxury Checkout Options</h3>
+                    <p class="text-xs text-[#5C2433] mt-1">Split into 4 interest-free payments, 1-click express wallets, or pay upon white-glove delivery.</p>
+                </div>
+
+                <!-- Modern Payment Method Pills -->
+                <div class="flex flex-wrap items-center justify-center gap-2.5 sm:gap-3">
+                    <div class="px-4 py-2 rounded-2xl bg-blush-50 border border-gold/40 flex items-center gap-2 shadow-sm">
+                        <span class="font-bold text-xs tracking-wider text-[#1A1F71]">VISA</span>
+                        <span class="text-gold/50">/</span>
+                        <span class="font-bold text-xs text-[#EB001B]">Mastercard</span>
+                    </div>
+                    <div class="px-4 py-2 rounded-2xl bg-[#111111] text-white border border-gold/40 flex items-center gap-1.5 shadow-sm">
+                        <i data-lucide="smartphone" class="w-3.5 h-3.5 text-gold-light"></i>
+                        <span class="font-semibold text-xs">Apple Pay</span>
+                    </div>
+                    <div class="px-4 py-2 rounded-2xl bg-blush-50 border border-gold/40 flex items-center gap-1.5 shadow-sm">
+                        <span class="font-semibold text-xs text-[#3A121C]">Google Pay</span>
+                    </div>
+                    <div class="px-4 py-2 rounded-2xl bg-[#E8FFF6] border border-[#3BFFC1] flex items-center gap-1.5 shadow-sm">
+                        <span class="font-extrabold text-xs text-[#0B3B2D] tracking-tight">tabby</span>
+                        <span class="text-[10px] text-[#0B3B2D]/80 font-medium">4x 0%</span>
+                    </div>
+                    <div class="px-4 py-2 rounded-2xl bg-[#FFF3EB] border border-[#F5B08C] flex items-center gap-1.5 shadow-sm">
+                        <span class="font-extrabold text-xs text-[#6B2D14] tracking-tight">tamara</span>
+                        <span class="text-[10px] text-[#6B2D14]/80 font-medium">Split</span>
+                    </div>
+                    <div class="px-4 py-2 rounded-2xl bg-burgundy text-white border border-gold/50 flex items-center gap-1.5 shadow-sm">
+                        <i data-lucide="banknote" class="w-3.5 h-3.5 text-gold-light"></i>
+                        <span class="font-medium text-xs">Cash on Delivery</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. Luxury Footer (Preserving Exact Brand Logo & Layout + Payment Badges) -->
+    <footer id="footer" class="bg-[#580E20] text-white relative overflow-hidden mt-8 border-t border-gold/40">
+        <!-- Subtle Silk Radial Glow in Footer -->
+        <div class="absolute inset-0 bg-[radial-gradient(circle_at_top,#7A1830_0%,#4A0A19_75%)] opacity-80 pointer-events-none"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 relative z-10">
+            <div class="grid grid-cols-1 md:grid-cols-3 items-center gap-8 text-center md:text-left">
+                
+                <!-- Left: Gold & Pink Rose Emblem + ELYRA BLOOMS -->
+                <div class="flex items-center justify-center md:justify-start gap-3.5">
+                    <div class="w-12 h-12 flex items-center justify-center">
+                        <svg viewBox="0 0 64 64" class="w-full h-full" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M24 34C22 44 26 53 36 59" stroke="#E5C567" stroke-width="2" stroke-linecap="round"/>
+                            <path d="M23 43C16 42 12 45 11 49C16 49 20 47 23 43Z" fill="#E5C567"/>
+                            <path d="M27 49C33 47 38 49 40 53C35 54 30 52 27 49Z" fill="#E5C567"/>
+                            <circle cx="26" cy="22" r="13" fill="#E589A1"/>
+                            <path d="M26 12C20 12 16 17 17 22C18 27 23 30 28 29C33 28 36 23 35 18C34 14 30 12 26 12Z" stroke="#FFF0F3" stroke-width="1.1"/>
+                            <path d="M26 15C22 15 20 18 20.5 21.5C21 24.5 24 26.5 27.5 26C30.5 25.5 32.5 22.5 31.5 19.5" stroke="#FFF0F3" stroke-width="1.1"/>
+                        </svg>
+                    </div>
+                    <div>
+                        <span class="font-serif text-2xl tracking-[0.16em] font-semibold gold-text-gradient block leading-none">ELYRA</span>
+                        <span class="text-[10px] tracking-[0.38em] text-blush-200/85 uppercase mt-1.5 block">BLOOMS</span>
+                    </div>
+                </div>
+
+                <!-- Center: Links & Circular Gold-Outlined Social Icons -->
+                <div class="flex flex-col items-center justify-center space-y-4">
+                    <div class="flex items-center gap-5 text-xs sm:text-sm tracking-widest uppercase text-blush-100/90 font-light">
+                        <a href="#bestsellers" class="hover:text-gold-light transition-colors">Shop</a>
+                        <span class="text-gold/50">|</span>
+                        <a href="#occasions" class="hover:text-gold-light transition-colors">Occasions</a>
+                        <span class="text-gold/50">|</span>
+                        <a href="#customizer" class="hover:text-gold-light transition-colors">Atelier</a>
+                        <span class="text-gold/50">|</span>
+                        <a href="#footer" class="hover:text-gold-light transition-colors">Contact</a>
+                    </div>
+                    
+                    <div class="flex items-center gap-3.5">
+                        <!-- Instagram -->
+                        <a href="#" aria-label="Instagram" class="w-9 h-9 rounded-full border border-gold/60 bg-burgundy-dark/60 flex items-center justify-center text-gold-light hover:bg-gold hover:text-burgundy-deep transition-all duration-300">
+                            <i data-lucide="instagram" class="w-4 h-4"></i>
+                        </a>
+                        <!-- TikTok SVG -->
+                        <a href="#" aria-label="TikTok" class="w-9 h-9 rounded-full border border-gold/60 bg-burgundy-dark/60 flex items-center justify-center text-gold-light hover:bg-gold hover:text-burgundy-deep transition-all duration-300">
+                            <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z"/></svg>
+                        </a>
+                        <!-- WhatsApp SVG -->
+                        <a href="#" aria-label="WhatsApp" class="w-9 h-9 rounded-full border border-gold/60 bg-burgundy-dark/60 flex items-center justify-center text-gold-light hover:bg-gold hover:text-burgundy-deep transition-all duration-300">
+                            <i data-lucide="message-circle" class="w-4 h-4"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Right: Calligraphic Thank You Note -->
+                <div class="text-center md:text-right">
+                    <p class="font-script text-4xl sm:text-[42px] text-gold-light leading-none">
+                        Thank you <span class="font-serif text-2xl font-light">♡</span>
+                    </p>
+                    <p class="text-[11px] tracking-[0.14em] text-blush-200/80 mt-1 font-light">
+                        for being a part of our story
+                    </p>
+                </div>
+
+            </div>
+
+            <!-- Bottom Accepted Payments & Copyright Strip -->
+            <div class="mt-8 pt-6 border-t border-gold/20 flex flex-col sm:flex-row items-center justify-between gap-4 text-[11px] text-blush-200/75">
+                <div class="text-center sm:text-left space-y-1">
+                    <p>© 2026 ELYRA BLOOMS. All rights reserved. Handcrafted with love.</p>
+                    <p class="text-gold-light/90 font-medium">Developer: Aymane Assaidi</p>
+                </div>
+                <div class="flex flex-wrap items-center justify-center gap-2">
+                    <span class="px-2.5 py-1 rounded bg-white/10 border border-gold/30 text-gold-light font-semibold">VISA</span>
+                    <span class="px-2.5 py-1 rounded bg-white/10 border border-gold/30 text-gold-light font-semibold">Mastercard</span>
+                    <span class="px-2.5 py-1 rounded bg-white/10 border border-gold/30 text-gold-light font-semibold">Apple Pay</span>
+                    <span class="px-2.5 py-1 rounded bg-white/10 border border-gold/30 text-gold-light font-semibold">PayPal</span>
+                    <span class="px-2.5 py-1 rounded bg-white/10 border border-gold/30 text-gold-light font-semibold">Tabby 4x</span>
+                    <span class="px-2.5 py-1 rounded bg-white/10 border border-gold/30 text-gold-light font-semibold">COD</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ===================================================================== -->
+    <!-- INTERACTIVE DRAWERS & MULTI-STEP LUXURY CHECKOUT MODALS               -->
+    <!-- ===================================================================== -->
+
+    <!-- Slide-Over Shopping Cart Drawer -->
+    <div id="cart-drawer-backdrop" onclick="toggleCartDrawer()" class="fixed inset-0 bg-burgundy-deep/50 backdrop-blur-sm z-50 hidden opacity-0 transition-opacity duration-300"></div>
+    <aside id="cart-drawer" class="fixed top-0 right-0 h-full w-full max-w-md bg-[#FFF8FA] border-l border-gold/40 shadow-2xl z-50 transform translate-x-full transition-transform duration-300 flex flex-col">
+        
+        <!-- Drawer Header -->
+        <div class="px-6 py-5 bg-[#FCE7EC] border-b border-gold/30 flex items-center justify-between">
+            <div class="flex items-center gap-2.5">
+                <i data-lucide="shopping-bag" class="w-5 h-5 text-burgundy"></i>
+                <h3 class="font-serif text-2xl font-semibold text-burgundy">Your Luxury Bag</h3>
+            </div>
+            <button onclick="toggleCartDrawer()" class="p-2 rounded-full hover:bg-blush-200 text-burgundy transition-colors">
+                <i data-lucide="x" class="w-5 h-5"></i>
+            </button>
+        </div>
+
+        <!-- Cart Items Container -->
+        <div id="cart-items-container" class="flex-1 overflow-y-auto p-6 space-y-4">
+            <!-- Items injected via JS -->
+        </div>
+
+        <!-- Cart Footer & Checkout -->
+        <div class="p-6 bg-[#FCE7EC]/80 border-t border-gold/30 space-y-3.5">
+            <!-- Promo Code Input -->
+            <div class="flex gap-2">
+                <input type="text" id="promo-code-input" placeholder="Promo code (try ELYRA10)" class="flex-1 px-3.5 py-2 rounded-full bg-white border border-gold/40 text-xs focus:outline-none focus:border-burgundy">
+                <button onclick="applyPromoCode()" class="px-4 py-2 rounded-full bg-burgundy/10 hover:bg-burgundy hover:text-white text-burgundy text-xs font-semibold border border-burgundy/30 transition-colors">
+                    Apply
+                </button>
+            </div>
+
+            <div class="flex items-center justify-between text-xs text-burgundy/80">
+                <span>Complimentary Silk Wrap & Wax Note</span>
+                <span class="font-semibold text-gold-dark">Included</span>
+            </div>
+            <div id="discount-row" class="hidden items-center justify-between text-xs text-emerald-700 font-medium">
+                <span>VIP Promo Discount (10%)</span>
+                <span id="cart-discount-amount">-$0.00</span>
+            </div>
+            <div class="flex items-center justify-between text-lg font-serif font-bold text-burgundy border-t border-blush-200 pt-2.5">
+                <span>Total</span>
+                <span id="cart-subtotal">$0.00</span>
+            </div>
+            <!-- Live Installment Preview -->
+            <p class="text-[11px] text-center text-[#5C2433] bg-white/80 py-1.5 px-3 rounded-full border border-gold/30">
+                Or 4 interest-free payments of <strong id="tabby-installment-preview" class="text-burgundy">$0.00</strong> with <strong>Tabby</strong>
+            </p>
+            <button onclick="openCheckoutModal()" id="checkout-btn" class="w-full py-3.5 rounded-full bg-burgundy hover:bg-burgundy-light text-white font-medium text-sm tracking-wide shadow-lg transition-all flex items-center justify-center gap-2 disabled:opacity-40 disabled:cursor-not-allowed">
+                <span>Proceed to Secure Checkout</span>
+                <i data-lucide="lock" class="w-4 h-4"></i>
+            </button>
+        </div>
+    </aside>
+
+    <!-- Slide-Over Wishlist Drawer -->
+    <div id="wishlist-drawer-backdrop" onclick="toggleWishlistDrawer()" class="fixed inset-0 bg-burgundy-deep/50 backdrop-blur-sm z-50 hidden opacity-0 transition-opacity duration-300"></div>
+    <aside id="wishlist-drawer" class="fixed top-0 right-0 h-full w-full max-w-md bg-[#FFF8FA] border-l border-gold/40 shadow-2xl z-50 transform translate-x-full transition-transform duration-300 flex flex-col">
+        <div class="px-6 py-5 bg-[#FCE7EC] border-b border-gold/30 flex items-center justify-between">
+            <div class="flex items-center gap-2.5">
+                <i data-lucide="heart" class="w-5 h-5 text-burgundy fill-burgundy"></i>
+                <h3 class="font-serif text-2xl font-semibold text-burgundy">Saved Favorites</h3>
+            </div>
+            <button onclick="toggleWishlistDrawer()" class="p-2 rounded-full hover:bg-blush-200 text-burgundy transition-colors">
+                <i data-lucide="x" class="w-5 h-5"></i>
+            </button>
+        </div>
+        <div id="wishlist-items-container" class="flex-1 overflow-y-auto p-6 space-y-4">
+            <!-- Populated via JS -->
+        </div>
+    </aside>
+
+    <!-- Advanced Multi-Method Secure Checkout Modal -->
+    <div id="checkout-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-burgundy-deep/65 backdrop-blur-sm overflow-y-auto">
+        <div class="bg-[#FFF8FA] border border-gold/50 rounded-3xl max-w-2xl w-full overflow-hidden shadow-2xl relative my-8">
+            <!-- Header -->
+            <div class="px-6 py-4 bg-[#FCE7EC] border-b border-gold/35 flex items-center justify-between">
+                <div class="flex items-center gap-2">
+                    <i data-lucide="shield-check" class="w-5 h-5 text-burgundy"></i>
+                    <h3 class="font-serif text-2xl font-semibold text-burgundy">Elyra Express Luxury Checkout</h3>
+                </div>
+                <button onclick="closeCheckoutModal()" class="p-1.5 rounded-full hover:bg-blush-200 text-burgundy">
+                    <i data-lucide="x" class="w-5 h-5"></i>
+                </button>
+            </div>
+
+            <div id="checkout-body" class="p-6 sm:p-8 space-y-6 max-h-[82vh] overflow-y-auto">
+                <!-- Delivery Details & Time Slot -->
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                    <div>
+                        <label class="block text-[11px] font-bold uppercase tracking-wider text-burgundy mb-1">Recipient Full Name</label>
+                        <input type="text" id="chk-name" placeholder="e.g. Sophia Al-Mansoor" class="w-full px-4 py-2.5 rounded-xl bg-white border border-gold/40 text-xs focus:outline-none focus:border-burgundy">
+                    </div>
+                    <div>
+                        <label class="block text-[11px] font-bold uppercase tracking-wider text-burgundy mb-1">Recipient Phone</label>
+                        <input type="tel" id="chk-phone" placeholder="+971 50 000 0000" class="w-full px-4 py-2.5 rounded-xl bg-white border border-gold/40 text-xs focus:outline-none focus:border-burgundy">
+                    </div>
+                    <div class="sm:col-span-2">
+                        <label class="block text-[11px] font-bold uppercase tracking-wider text-burgundy mb-1">Delivery Address & City</label>
+                        <input type="text" id="chk-address" placeholder="Villa / Apartment, Street, District" class="w-full px-4 py-2.5 rounded-xl bg-white border border-gold/40 text-xs focus:outline-none focus:border-burgundy">
+                    </div>
+                    <div>
+                        <label class="block text-[11px] font-bold uppercase tracking-wider text-burgundy mb-1">Delivery Date</label>
+                        <input type="date" id="chk-date" class="w-full px-4 py-2.5 rounded-xl bg-white border border-gold/40 text-xs focus:outline-none focus:border-burgundy">
+                    </div>
+                    <div>
+                        <label class="block text-[11px] font-bold uppercase tracking-wider text-burgundy mb-1">Chilled Delivery Window</label>
+                        <select id="chk-slot" class="w-full px-4 py-2.5 rounded-xl bg-white border border-gold/40 text-xs focus:outline-none focus:border-burgundy">
+                            <option>Express Same-Day (Within 2 Hours)</option>
+                            <option>Morning Bloom (10:00 AM – 1:00 PM)</option>
+                            <option>Afternoon Elegance (2:00 PM – 6:00 PM)</option>
+                            <option>Evening Candlelight (7:00 PM – 10:00 PM)</option>
+                        </select>
+                    </div>
+                </div>
+
+                <!-- Payment Method Selector -->
+                <div>
+                    <label class="block text-[11px] font-bold uppercase tracking-wider text-burgundy mb-2.5">Select Payment Method</label>
+                    <div class="grid grid-cols-2 sm:grid-cols-3 gap-2.5" id="payment-methods-grid">
+                        <button type="button" onclick="selectPaymentMethod('card')" data-pay="card" class="pay-opt-btn p-3 rounded-2xl border-2 border-burgundy bg-blush-100/80 text-left transition-all">
+                            <div class="flex items-center justify-between mb-1">
+                                <i data-lucide="credit-card" class="w-4 h-4 text-burgundy"></i>
+                                <span class="text-[9px] font-bold text-burgundy uppercase">3D Secure</span>
+                            </div>
+                            <p class="text-xs font-semibold text-[#3A121C]">Credit / Debit Card</p>
+                            <p class="text-[10px] text-burgundy/70">Visa, Mastercard, Amex</p>
+                        </button>
+
+                        <button type="button" onclick="selectPaymentMethod('applepay')" data-pay="applepay" class="pay-opt-btn p-3 rounded-2xl border border-gold/40 bg-white hover:border-burgundy/50 text-left transition-all">
+                            <div class="flex items-center justify-between mb-1">
+                                <i data-lucide="smartphone" class="w-4 h-4 text-[#111]"></i>
+                                <span class="text-[9px] font-bold text-emerald-700 uppercase">1-Click</span>
+                            </div>
+                            <p class="text-xs font-semibold text-[#3A121C]">Apple / Google Pay</p>
+                            <p class="text-[10px] text-burgundy/70">Instant biometric pay</p>
+                        </button>
+
+                        <button type="button" onclick="selectPaymentMethod('tabby')" data-pay="tabby" class="pay-opt-btn p-3 rounded-2xl border border-gold/40 bg-white hover:border-burgundy/50 text-left transition-all">
+                            <div class="flex items-center justify-between mb-1">
+                                <span class="font-extrabold text-xs text-[#0B3B2D]">tabby</span>
+                                <span class="text-[9px] font-bold bg-[#E8FFF6] text-[#0B3B2D] px-1.5 rounded">0% APR</span>
+                            </div>
+                            <p class="text-xs font-semibold text-[#3A121C]">Split in 4 Payments</p>
+                            <p id="modal-tabby-amount" class="text-[10px] text-burgundy/70">$0.00 / month</p>
+                        </button>
+
+                        <button type="button" onclick="selectPaymentMethod('paypal')" data-pay="paypal" class="pay-opt-btn p-3 rounded-2xl border border-gold/40 bg-white hover:border-burgundy/50 text-left transition-all">
+                            <div class="flex items-center justify-between mb-1">
+                                <i data-lucide="wallet" class="w-4 h-4 text-[#003087]"></i>
+                                <span class="text-[9px] font-bold text-[#003087] uppercase">Protected</span>
+                            </div>
+                            <p class="text-xs font-semibold text-[#3A121C]">PayPal Express</p>
+                            <p class="text-[10px] text-burgundy/70">Buyer protection</p>
+                        </button>
+
+                        <button type="button" onclick="selectPaymentMethod('cod')" data-pay="cod" class="pay-opt-btn sm:col-span-2 p-3 rounded-2xl border border-gold/40 bg-white hover:border-burgundy/50 text-left transition-all">
+                            <div class="flex items-center justify-between mb-1">
+                                <i data-lucide="banknote" class="w-4 h-4 text-gold-dark"></i>
+                                <span class="text-[9px] font-bold text-gold-dark uppercase">Pay on Arrival</span>
+                            </div>
+                            <p class="text-xs font-semibold text-[#3A121C]">Cash on Delivery (الدفع عند الاستلام)</p>
+                            <p class="text-[10px] text-burgundy/70">Pay cash or POS terminal upon receiving your bouquet</p>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Dynamic Payment Details Box -->
+                <div id="payment-details-panel" class="p-4 rounded-2xl bg-blush-50/90 border border-gold/35 space-y-3">
+                    <!-- Populated via JS based on selected payment method -->
+                </div>
+
+                <!-- Confirm Order CTA -->
+                <div class="pt-2">
+                    <button type="button" onclick="completeLuxuryOrder()" class="w-full py-4 rounded-full bg-burgundy hover:bg-burgundy-light text-white font-semibold text-sm tracking-wide shadow-xl transition-all flex items-center justify-center gap-2">
+                        <i data-lucide="sparkles" class="w-4 h-4 text-gold-light"></i>
+                        <span id="confirm-order-btn-text">Complete Order • $0.00</span>
+                    </button>
+                    <p class="text-[10px] text-center text-burgundy/65 mt-2 flex items-center justify-center gap-1.5">
+                        <i data-lucide="lock" class="w-3 h-3"></i>
+                        <span>256-Bit SSL Encrypted • Instant Digital Gift Receipt Sent via Email & WhatsApp</span>
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Account VIP Modal -->
+    <div id="account-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-burgundy-deep/60 backdrop-blur-sm">
+        <div class="bg-[#FFF8FA] border border-gold/50 rounded-3xl max-w-md w-full p-6 sm:p-8 shadow-2xl relative text-center">
+            <button onclick="toggleAccountModal()" class="absolute top-4 right-4 p-2 rounded-full hover:bg-blush-100 text-burgundy">
+                <i data-lucide="x" class="w-4 h-4"></i>
+            </button>
+            <div class="w-14 h-14 rounded-full bg-blush-100 border border-gold/50 flex items-center justify-center mx-auto mb-3 text-burgundy">
+                <i data-lucide="crown" class="w-7 h-7"></i>
+            </div>
+            <h3 class="font-serif text-2xl font-bold text-[#3A121C]">Elyra Privé Rewards</h3>
+            <p class="text-xs text-[#5C2433] mt-1 mb-5">Sign in to access saved recipient dates, VIP seasonal previews, and 10% loyalty rewards.</p>
+            <input type="email" placeholder="Enter your email address" class="w-full px-4 py-3 rounded-full bg-white border border-gold/40 text-xs mb-3 focus:outline-none focus:border-burgundy">
+            <button onclick="toggleAccountModal(); showToast('Welcome to Elyra Privé! Use code ELYRA10 at checkout ♥')" class="w-full py-3 rounded-full bg-burgundy hover:bg-burgundy-light text-white text-xs font-semibold tracking-wider uppercase shadow-md transition-all">
+                Continue to VIP Lounge
+            </button>
+        </div>
+    </div>
+
+    <!-- Search Modal Overlay -->
+    <div id="search-modal" class="fixed inset-0 z-50 hidden items-start justify-center pt-24 p-4 bg-burgundy-deep/55 backdrop-blur-sm">
+        <div class="bg-[#FFF8FA] border border-gold/50 rounded-3xl max-w-xl w-full p-6 shadow-2xl">
+            <div class="flex items-center justify-between mb-4">
+                <span class="font-serif text-xl font-semibold text-burgundy">Search Elyra Collections</span>
+                <button onclick="toggleSearchModal()" class="p-1.5 rounded-full hover:bg-blush-100 text-burgundy">
+                    <i data-lucide="x" class="w-5 h-5"></i>
+                </button>
+            </div>
+            <div class="relative">
+                <input 
+                    type="text" 
+                    id="search-input" 
+                    oninput="handleSearch(this.value)"
+                    placeholder="Search rose bouquets, luminous hatboxes, velvet..." 
+                    class="w-full pl-11 pr-4 py-3 rounded-full bg-blush-100/70 border border-gold/40 focus:border-burgundy focus:outline-none text-sm text-[#3A121C]"
+                >
+                <i data-lucide="search" class="w-4 h-4 text-burgundy/60 absolute left-4 top-1/2 -translate-y-1/2"></i>
+            </div>
+            <div id="search-results" class="mt-4 space-y-2 max-h-64 overflow-y-auto">
+                <!-- Live search matches -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Product Quick-View Modal (For Custom Wax-Sealed Gift Notes) -->
+    <div id="quickview-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-burgundy-deep/60 backdrop-blur-sm">
+        <div class="bg-[#FFF8FA] border border-gold/50 rounded-3xl max-w-2xl w-full overflow-hidden shadow-2xl relative">
+            <button onclick="closeQuickView()" class="absolute top-4 right-4 z-10 w-9 h-9 rounded-full bg-white/85 backdrop-blur-md border border-gold/40 flex items-center justify-center text-burgundy hover:bg-burgundy hover:text-white transition-colors">
+                <i data-lucide="x" class="w-4 h-4"></i>
+            </button>
+            <div id="quickview-content" class="grid grid-cols-1 md:grid-cols-2">
+                <!-- Populated dynamically via JS -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Luxury Toast Notification -->
+    <div id="toast-notification" class="fixed bottom-6 left-1/2 -translate-x-1/2 z-50 pointer-events-none opacity-0 transform translate-y-4 transition-all duration-300">
+        <div class="bg-[#580E20] text-white border border-gold/60 px-6 py-3 rounded-full shadow-2xl flex items-center gap-2.5 text-xs sm:text-sm tracking-wide">
+            <span class="text-gold-light">♥</span>
+            <span id="toast-message">Added to your luxury bag</span>
+        </div>
+    </div>
+
+    <!-- ===================================================================== -->
+    <!-- JAVASCRIPT APPLICATION LOGIC                                          -->
+    <!-- ===================================================================== -->
+    <script>
+        // 1. Product Catalog Data (Curated High-Resolution Floral & Gift Photography)
+        const products = [
+            {
+                id: 1,
+                name: "Blush Velvet Rose Bouquet",
+                category: "Bouquets",
+                price: 85.00,
+                stems: "24 Pink Ecuadorian Roses & Gypsophila",
+                description: "Hand-tied pastel blush roses nestled in delicate baby's breath, wrapped in matte silk paper and finished with our signature deep burgundy satin bow.",
+                image: "https://images.unsplash.com/photo-1582794543139-8ac9cb0f7b11?auto=format&fit=crop&w=900&q=90",
+                hasFairyLights: false,
+                badge: "Best Seller"
+            },
+            {
+                id: 2,
+                name: "Crimson Royal Rose Bouquet",
+                category: "Bouquets",
+                price: 95.00,
+                stems: "24 Deep Crimson Freedom Roses",
+                description: "Velvety deep red roses accented with delicate white gypsophila, wrapped in layered pearl-ivory and blush couture paper with a burgundy ribbon.",
+                image: "https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=900&q=90",
+                hasFairyLights: false,
+                badge: "Signature"
+            },
+            {
+                id: 3,
+                name: "Luminous Pearl Hatbox",
+                category: "Flower Boxes",
+                price: 120.00,
+                stems: "30 Blush Roses in Signature Round Box",
+                description: "Our iconic blush cylinder hatbox embossed in gold foil, brimming with fresh pink roses and woven with warm micro-LED fairy lights for an enchanting evening glow.",
+                image: "https://images.unsplash.com/photo-1563241527-3004b7be0ffd?auto=format&fit=crop&w=900&q=90",
+                hasFairyLights: true,
+                badge: "Fairy Glow"
+            },
+            {
+                id: 4,
+                name: "Enchanted Glow Square Box",
+                category: "Flower Boxes",
+                price: 135.00,
+                stems: "28 Pink Roses, Baby's Breath & Fairy Lights",
+                description: "A structured blush keepsake gift box tied with a champagne-pink satin ribbon, overflowing with blooming pink roses illuminated by warm golden fairy lights.",
+                image: "https://images.unsplash.com/photo-1526047932273-341f2a7631f9?auto=format&fit=crop&w=900&q=90",
+                hasFairyLights: true,
+                badge: "Luxury Gift"
+            },
+            {
+                id: 5,
+                name: "Eid Gold & Rose Celebration Set",
+                category: "Gifts",
+                price: 155.00,
+                stems: "Blush Rose Arrangement + Artisanal Pralines",
+                description: "Designed for Eid and grand celebrations: fresh pastel roses paired with a gold-foiled Belgian praline chest and a scented Damask rose candle.",
+                image: "https://images.unsplash.com/photo-1561181286-d3fee7d55364?auto=format&fit=crop&w=900&q=90",
+                hasFairyLights: true,
+                badge: "Eid Edition"
+            },
+            {
+                id: 6,
+                name: "Pressed Rose & Gold Foil Keychain",
+                category: "Keychains",
+                price: 28.00,
+                stems: "Real Preserved Mini Rose in Crystal Resin",
+                description: "Handcrafted crystal resin heart keepsake encapsulating real dried pink rose petals and 24k gold leaf flakes with an engraved ELYRA gold clasp.",
+                image: "https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=900&q=90",
+                hasFairyLights: false,
+                badge: "Keepsake"
+            }
+        ];
+
+        // Occasions & Holidays Data (الأعياد والمناسبات)
+        const occasionsData = {
+            eid: {
+                tag: "Eid & Festive Celebrations • الأعياد",
+                title: "Eid Al-Fitr & Eid Al-Adha Luxury Collection",
+                description: "Celebrate blessed gatherings with our gold-embossed rose hatboxes, artisanal sweets, and complimentary calligraphy 'Eid Mubarak' wax-sealed cards.",
+                offer: "Complimentary Gold Gift Tag • Use code EID10",
+                price: 155.00,
+                productId: 5,
+                image: "https://images.unsplash.com/photo-1561181286-d3fee7d55364?auto=format&fit=crop&w=900&q=90"
+            },
+            anniversary: {
+                tag: "Eternal Romance • ذكرى الحب",
+                title: "Velvet Crimson & Champagne Keepsake",
+                description: "Express timeless devotion with 24 velvety red Freedom roses paired with a preserved rose resin keychain that lasts forever.",
+                offer: "Includes Free Love Letter Wax Seal & Fairy Lights",
+                price: 95.00,
+                productId: 2,
+                image: "https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=900&q=90"
+            },
+            birthday: {
+                tag: "Birthday Wishes • أعياد الميلاد",
+                title: "Luminous Fairy-Light Birthday Hatbox",
+                description: "Make their birthday wish unforgettable with our glowing pink rose hatbox that lights up the room the moment it arrives.",
+                offer: "Free Gold Acrylic 'Happy Birthday' Topper",
+                price: 120.00,
+                productId: 3,
+                image: "https://images.unsplash.com/photo-1563241527-3004b7be0ffd?auto=format&fit=crop&w=900&q=90"
+            },
+            wedding: {
+                tag: "Bridal & Engagement • حفلات الزفاف",
+                title: "Pearl & Blush Bridal Keepsake Box",
+                description: "Hand-selected ivory and blush garden roses finished with trailing silk ribbons for engagements, bridal showers, and nikah ceremonies.",
+                offer: "Includes Matching Groom Boutonnière",
+                price: 135.00,
+                productId: 4,
+                image: "https://images.unsplash.com/photo-1526047932273-341f2a7631f9?auto=format&fit=crop&w=900&q=90"
+            },
+            graduation: {
+                tag: "Milestones & Success • التخرج والنجاح",
+                title: "Blush Velvet Success Bouquet",
+                description: "Congratulate their proudest achievement with a radiant pastel rose arrangement and a custom metallic gold congratulatory scroll.",
+                offer: "Same-Day Campus or Home Delivery",
+                price: 85.00,
+                productId: 1,
+                image: "https://images.unsplash.com/photo-1582794543139-8ac9cb0f7b11?auto=format&fit=crop&w=900&q=90"
+            }
+        };
+
+        // Hero Slides Content
+        const heroSlides = [
+            {
+                kicker: "MORE THAN FLOWERS...",
+                title: "A Feeling",
+                subtitle: "Handmade Bouquets • Luxury Gifts • Special Moments"
+            },
+            {
+                kicker: "EID & SPECIAL CELEBRATIONS...",
+                title: "Pure Elegance",
+                subtitle: "Illuminated Hatboxes • Velvet Ribbons • Custom Notes"
+            },
+            {
+                kicker: "CRAFTED TO ENCHANT...",
+                title: "Everlasting Grace",
+                subtitle: "Same-Day Chilled Delivery • Signature Keepsake Boxes"
+            },
+            {
+                kicker: "CELEBRATE LOVE...",
+                title: "Unforgettable",
+                subtitle: "Bespoke Arrangements • Handcrafted with Passion"
+            }
+        ];
+
+        function escapeHTML(s) {
+            return String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+        }
+
+        // Application State
+        let cart = [];
+        let wishlist = new Set();
+        let activeCategory = 'All';
+        let promoDiscount = 0;
+        let selectedPayment = 'card';
+        let petalsActive = true;
+
+        // Customizer State
+        let customState = {
+            basePrice: 95,
+            color: 'Blush Pink',
+            colorPrice: 0,
+            wrap: 'Burgundy Silk',
+            wrapPrice: 0,
+            addons: [],
+            image: 'https://images.unsplash.com/photo-1582794543139-8ac9cb0f7b11?auto=format&fit=crop&w=800&q=85'
+        };
+
+        // Initialize Lucide Icons & Render Initial View
+        document.addEventListener('DOMContentLoaded', () => {
+            try { const saved = JSON.parse(localStorage.getItem('elyra-cart') || '[]'); if (Array.isArray(saved)) cart = saved.filter(i => i && i.price >= 0 && i.qty > 0); } catch (e) { cart = []; }
+            ['checkout-modal', 'account-modal', 'search-modal', 'quickview-modal'].forEach(id => {
+                const m = document.getElementById(id); if (m) { m.setAttribute('role', 'dialog'); m.setAttribute('aria-modal', 'true'); }
+            });
+            document.getElementById('toast-notification').setAttribute('role', 'status');
+            document.addEventListener('keydown', e => {
+                if (e.key !== 'Escape') return;
+                ['quickview-modal', 'search-modal', 'account-modal', 'checkout-modal'].forEach(id => {
+                    const m = document.getElementById(id); if (m && !m.classList.contains('hidden')) { m.classList.add('hidden'); m.classList.remove('flex'); }
+                });
+                ['cart-drawer', 'wishlist-drawer'].forEach(id => {
+                    if (!document.getElementById(id).classList.contains('translate-x-full')) (id === 'cart-drawer' ? toggleCartDrawer : toggleWishlistDrawer)();
+                });
+            });
+            lucide.createIcons();
+            renderProducts(products);
+            selectOccasion('eid');
+            createFloatingPetals();
+            updateCartUI();
+            updateWishlistUI();
+            selectPaymentMethod('card');
+        });
+
+        // 2. Render Product Grid (With High-Res Curated Floral Photography & Branded Badges)
+        function renderProducts(items) {
+            const grid = document.getElementById('products-grid');
+            grid.innerHTML = '';
+
+            items.forEach(product => {
+                const isWished = wishlist.has(product.id);
+                const card = document.createElement('div');
+                card.className = "group relative flex flex-col items-center";
+
+                card.innerHTML = `
+                    <!-- Luxury Image Frame -->
+                    <div class="relative w-full aspect-[4/4.5] rounded-[1.75rem] overflow-hidden border border-gold/45 shadow-luxury bg-blush-100 cursor-pointer" onclick="openQuickView(${product.id})">
+                        <img 
+                            src="${product.image}" 
+                            alt="${product.name}"
+                            loading="lazy" decoding="async" onerror="this.src='https://placehold.co/600x700/F8D0DA/641226?text=${encodeURIComponent(product.name)}'"
+                            class="w-full h-full object-cover object-center transform group-hover:scale-105 transition-transform duration-700"
+                        >
+                        
+                        <!-- Soft Warm Glow & Fairy Light Shimmer for Box Products -->
+                        ${product.hasFairyLights ? `
+                            <div class="absolute inset-0 bg-gradient-to-t from-amber-500/15 via-transparent to-amber-200/15 pointer-events-none"></div>
+                            <span class="fairy-dot absolute top-1/3 left-1/4 w-2 h-2 rounded-full bg-amber-200 shadow-[0_0_12px_4px_rgba(253,230,138,0.9)]"></span>
+                            <span class="fairy-dot absolute top-1/2 right-1/3 w-1.5 h-1.5 rounded-full bg-amber-100 shadow-[0_0_10px_3px_rgba(253,230,138,0.85)]" style="animation-delay: 1s;"></span>
+                            <span class="fairy-dot absolute bottom-1/3 left-1/3 w-2 h-2 rounded-full bg-amber-200 shadow-[0_0_12px_4px_rgba(253,230,138,0.9)]" style="animation-delay: 1.8s;"></span>
+                        ` : ''}
+
+                        <!-- Top-Left Luxury Tag -->
+                        <span class="absolute top-3.5 left-3.5 bg-[#FCE7EC]/90 backdrop-blur-md border border-gold/50 px-3 py-1 rounded-full text-[10px] font-semibold tracking-wider uppercase text-burgundy shadow-sm">
+                            ${product.badge}
+                        </span>
+
+                        <!-- Subtle Bottom Vignette for Button Contrast -->
+                        <div class="absolute inset-x-0 bottom-0 h-24 bg-gradient-to-t from-[#3A0814]/40 to-transparent pointer-events-none"></div>
+
+                        <!-- Top-Right Wishlist Heart Button -->
+                        <button 
+                            onclick="event.stopPropagation(); toggleWishlist(${product.id})"
+                            aria-label="Add to Wishlist"
+                            class="absolute top-3.5 right-3.5 w-9 h-9 rounded-full bg-white/45 backdrop-blur-md border border-white/70 flex items-center justify-center text-white hover:bg-white hover:text-burgundy transition-all duration-300 shadow-sm"
+                        >
+                            <span class="text-base leading-none ${isWished ? 'text-burgundy scale-110' : ''}">
+                                ${isWished ? '♥' : '♡'}
+                            </span>
+                        </button>
+
+                        <!-- Overlapping Bottom Pill Button: Add to Cart ♡ -->
+                        <div class="absolute bottom-4 inset-x-0 flex justify-center px-4">
+                            <button 
+                                onclick="event.stopPropagation(); addToCart(${product.id})"
+                                class="bg-burgundy hover:bg-burgundy-light text-white text-xs sm:text-[13px] font-medium tracking-wide px-6 py-2.5 rounded-full shadow-[0_8px_20px_rgba(58,8,20,0.45)] border border-gold/40 flex items-center gap-2 transform group-hover:-translate-y-0.5 transition-all duration-300"
+                            >
+                                <span>Add to Cart</span>
+                                <span class="text-blush-200 text-sm leading-none">♡</span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Clean Product Title & Price Subtitle -->
+                    <div class="text-center mt-3.5 px-2">
+                        <h3 onclick="openQuickView(${product.id})" class="font-serif text-lg font-semibold text-[#3A121C] hover:text-burgundy cursor-pointer transition-colors">
+                            ${product.name}
+                        </h3>
+                        <p class="text-[11px] text-[#5C2433]/75 mt-0.5">${product.stems}</p>
+                        <p class="text-xs font-bold text-burgundy tracking-wider mt-1">
+                            $${product.price.toFixed(2)}
+                        </p>
+                    </div>
+                `;
+                grid.appendChild(card);
+            });
+        }
+
+        // 3. Category Filtering
+        function filterCategory(category) {
+            activeCategory = category;
+            
+            document.querySelectorAll('.filter-pill').forEach(pill => {
+                if (pill.dataset.pill === category) {
+                    pill.className = "filter-pill px-4 py-1.5 rounded-full text-xs font-medium bg-burgundy text-white border border-burgundy transition-all";
+                } else {
+                    pill.className = "filter-pill px-4 py-1.5 rounded-full text-xs font-medium bg-blush-100 text-burgundy border border-gold/40 hover:bg-blush-200 transition-all";
+                }
+            });
+
+            if (category === 'All') {
+                renderProducts(products);
+            } else {
+                const filtered = products.filter(p => p.category === category);
+                renderProducts(filtered.length ? filtered : products);
+            }
+
+            document.getElementById('bestsellers').scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }
+
+        // 3B. Occasions & Holidays Selector
+        function selectOccasion(key) {
+            const data = occasionsData[key];
+            const showcase = document.getElementById('occasion-showcase');
+
+            document.querySelectorAll('.occ-tab').forEach(tab => {
+                if (tab.dataset.occ === key) {
+                    tab.className = "occ-tab px-5 py-2.5 rounded-full text-xs sm:text-sm font-medium bg-burgundy text-white shadow-md border border-gold/40 transition-all flex items-center gap-2";
+                } else {
+                    tab.className = "occ-tab px-5 py-2.5 rounded-full text-xs sm:text-sm font-medium bg-white/80 text-[#4A1523] hover:bg-blush-100 border border-gold/35 transition-all flex items-center gap-2";
+                }
+            });
+
+            showcase.innerHTML = `
+                <div class="lg:col-span-5">
+                    <div class="relative rounded-2xl overflow-hidden aspect-[4/3] border border-gold/45 shadow-md">
+                        <img src="${data.image}" alt="${data.title}" class="w-full h-full object-cover">
+                        <span class="absolute top-3 left-3 bg-burgundy text-white text-[10px] font-semibold px-3 py-1 rounded-full border border-gold/40">
+                            ${data.offer}
+                        </span>
+                    </div>
+                </div>
+                <div class="lg:col-span-7 space-y-4">
+                    <span class="text-xs font-bold uppercase tracking-[0.2em] text-gold-dark">${data.tag}</span>
+                    <h3 class="font-serif text-2xl sm:text-3xl font-bold text-[#3A121C]">${data.title}</h3>
+                    <p class="text-xs sm:text-sm text-[#5C2433] leading-relaxed">${data.description}</p>
+                    <div class="flex flex-wrap items-center gap-4 pt-2">
+                        <div>
+                            <span class="text-[10px] uppercase tracking-widest text-burgundy/70 block">Celebration Bundle</span>
+                            <span class="font-serif text-2xl font-bold text-burgundy">$${products.find(p => p.id === data.productId).price.toFixed(2)}</span>
+                        </div>
+                        <button onclick="addToCart(${data.productId}, '${data.tag} Special Card')" class="px-7 py-3 rounded-full bg-burgundy hover:bg-burgundy-light text-white text-xs sm:text-sm font-medium shadow-md transition-all flex items-center gap-2">
+                            <span>Order Occasion Bundle</span>
+                            <span>♡</span>
+                        </button>
+                    </div>
+                </div>
+            `;
+        }
+
+        // 3C. Custom Bouquet Studio Logic
+        function updateCustomOption(el, type, value, price, imgUrl) {
+            if (type === 'color') {
+                customState.color = value;
+                customState.colorPrice = price;
+                if (imgUrl) {
+                    customState.image = imgUrl;
+                    document.getElementById('custom-preview-img').src = imgUrl;
+                }
+                document.querySelectorAll('.custom-color-btn').forEach(btn => {
+                    btn.classList.remove('border-2', 'border-burgundy', 'bg-blush-100/70');
+                    btn.classList.add('border', 'border-gold/35', 'bg-blush-50/60');
+                });
+                el.classList.remove('border', 'border-gold/35', 'bg-blush-50/60');
+                el.classList.add('border-2', 'border-burgundy', 'bg-blush-100/70');
+            } else if (type === 'wrap') {
+                customState.wrap = value;
+                customState.wrapPrice = price;
+                document.getElementById('custom-tag-wrap').textContent = `${value} Wrap`;
+                document.querySelectorAll('.custom-wrap-btn').forEach(btn => {
+                    btn.classList.remove('border-2', 'border-burgundy', 'bg-blush-100/70');
+                    btn.classList.add('border', 'border-gold/35', 'bg-blush-50/60');
+                });
+                el.classList.remove('border', 'border-gold/35', 'bg-blush-50/60');
+                el.classList.add('border-2', 'border-burgundy', 'bg-blush-100/70');
+            }
+            recalculateCustomBouquet();
+        }
+
+        function toggleCustomAddon(name, price, isChecked) {
+            if (isChecked) {
+                customState.addons.push({ name, price });
+            } else {
+                customState.addons = customState.addons.filter(a => a.name !== name);
+            }
+            const hasLights = customState.addons.some(a => a.name === 'Warm Fairy Lights');
+            document.getElementById('custom-lights-overlay').classList.toggle('hidden', !hasLights);
+            recalculateCustomBouquet();
+        }
+
+        function recalculateCustomBouquet() {
+            const addonsTotal = customState.addons.reduce((s, a) => s + a.price, 0);
+            const total = customState.basePrice + customState.colorPrice + customState.wrapPrice + addonsTotal;
+
+            document.getElementById('custom-summary-title').textContent = `${customState.color} Roses • 24 Stems`;
+            const addonNames = customState.addons.length ? customState.addons.map(a => a.name).join(', ') : 'No Extra Add-ons';
+            document.getElementById('custom-summary-addons').textContent = `Wrap: ${customState.wrap} • ${addonNames}`;
+            document.getElementById('custom-total-price').textContent = `$${total.toFixed(2)}`;
+            return total;
+        }
+
+        function addCustomBouquetToCart() {
+            const total = recalculateCustomBouquet();
+            const msg = document.getElementById('custom-card-msg').value.trim();
+            const addonText = customState.addons.length ? ` + ${customState.addons.map(a => a.name).join(', ')}` : '';
+            const customItem = {
+                id: Date.now(),
+                name: `Bespoke ${customState.color} (${customState.wrap}${addonText})`,
+                category: 'Personalized',
+                price: total,
+                image: customState.image,
+                qty: 1,
+                note: msg
+            };
+            cart.push(customItem);
+            updateCartUI();
+            showToast('Your custom-designed bouquet has been added to your bag ✨');
+            toggleCartDrawer();
+        }
+
+        // 4. Hero Slider Dots Interaction
+        function setHeroSlide(index) {
+            const slide = heroSlides[index];
+            const kickerEl = document.getElementById('hero-kicker');
+            const titleEl = document.getElementById('hero-title');
+            const subEl = document.getElementById('hero-subtitle');
+            const dots = document.querySelectorAll('.hero-dot');
+
+            kickerEl.style.opacity = 0;
+            titleEl.style.opacity = 0;
+
+            setTimeout(() => {
+                kickerEl.textContent = slide.kicker;
+                titleEl.innerHTML = `${slide.title} <span class="font-serif font-light text-4xl sm:text-5xl align-middle text-burgundy/85">♡</span>`;
+                subEl.textContent = slide.subtitle;
+                kickerEl.style.opacity = 1;
+                titleEl.style.opacity = 1;
+            }, 200);
+
+            dots.forEach((dot, i) => {
+                if (i === index) {
+                    dot.classList.remove('bg-burgundy/25');
+                    dot.classList.add('bg-burgundy', 'scale-110');
+                } else {
+                    dot.classList.remove('bg-burgundy', 'scale-110');
+                    dot.classList.add('bg-burgundy/25');
+                }
+            });
+        }
+
+        // 5. Wishlist Toggle & Drawer
+        function toggleWishlist(productId) {
+            const product = products.find(p => p.id === productId);
+            if (wishlist.has(productId)) {
+                wishlist.delete(productId);
+                showToast(`Removed ${product.name} from favorites`);
+            } else {
+                wishlist.add(productId);
+                showToast(`Saved ${product.name} to your favorites ♥`);
+            }
+            
+            updateWishlistUI();
+            const currentList = activeCategory === 'All' 
+                ? products 
+                : products.filter(p => p.category === activeCategory);
+            renderProducts(currentList.length ? currentList : products);
+        }
+
+        function updateWishlistUI() {
+            document.getElementById('wishlist-badge').textContent = wishlist.size;
+            const container = document.getElementById('wishlist-items-container');
+            if (wishlist.size === 0) {
+                container.innerHTML = `
+                    <div class="h-full flex flex-col items-center justify-center text-center py-12">
+                        <p class="font-serif text-xl text-burgundy">Your wishlist is empty</p>
+                        <p class="text-xs text-burgundy/65 mt-1">Tap the heart icon on any bouquet to save it here.</p>
+                    </div>
+                `;
+                return;
+            }
+            container.innerHTML = Array.from(wishlist).map(id => {
+                const p = products.find(item => item.id === id);
+                return `
+                    <div class="flex items-center gap-3.5 p-3.5 rounded-2xl bg-white border border-gold/30 shadow-sm">
+                        <img src="${p.image}" class="w-16 h-20 rounded-xl object-cover">
+                        <div class="flex-1">
+                            <h4 class="font-serif font-semibold text-base text-[#3A121C]">${p.name}</h4>
+                            <p class="text-xs font-bold text-burgundy mt-0.5">$${p.price.toFixed(2)}</p>
+                            <div class="flex gap-2 mt-2">
+                                <button onclick="addToCart(${p.id}); toggleWishlistDrawer();" class="px-3 py-1 rounded-full bg-burgundy text-white text-[11px]">Move to Bag</button>
+                                <button onclick="toggleWishlist(${p.id})" class="text-[11px] text-burgundy/60 underline">Remove</button>
+                            </div>
+                        </div>
+                    </div>
+                `;
+            }).join('');
+        }
+
+        function toggleWishlistDrawer() {
+            const drawer = document.getElementById('wishlist-drawer');
+            const backdrop = document.getElementById('wishlist-drawer-backdrop');
+            const isClosed = drawer.classList.contains('translate-x-full');
+
+            if (isClosed) {
+                backdrop.classList.remove('hidden');
+                setTimeout(() => backdrop.classList.remove('opacity-0'), 10);
+                drawer.classList.remove('translate-x-full');
+            } else {
+                drawer.classList.add('translate-x-full');
+                backdrop.classList.add('opacity-0');
+                setTimeout(() => backdrop.classList.add('hidden'), 300);
+            }
+        }
+
+        // 6. Shopping Cart & Promo Code Logic
+        function addToCart(productId, customNote = '') {
+            const product = products.find(p => p.id === productId);
+            const existing = cart.find(item => item.id === productId && item.note === customNote);
+
+            if (existing) {
+                existing.qty += 1;
+            } else {
+                cart.push({ ...product, qty: 1, note: customNote });
+            }
+
+            updateCartUI();
+            showToast(`Added "${product.name}" to your bag`);
+        }
+
+        function updateQuantity(index, delta) {
+            cart[index].qty += delta;
+            if (cart[index].qty <= 0) {
+                cart.splice(index, 1);
+            }
+            updateCartUI();
+        }
+
+        function applyPromoCode() {
+            const code = document.getElementById('promo-code-input').value.trim().toUpperCase();
+            if (code === 'ELYRA10' || code === 'EID10') {
+                promoDiscount = 0.10;
+                showToast('VIP Code Applied: 10% Luxury Discount Unlocked ✨');
+                updateCartUI();
+            } else {
+                showToast('Try code ELYRA10 for 10% off your order');
+            }
+        }
+
+        function getCartTotals() {
+            const rawSubtotal = cart.reduce((sum, item) => sum + (item.price * item.qty), 0);
+            const discountAmount = rawSubtotal * promoDiscount;
+            const finalTotal = Math.max(0, rawSubtotal - discountAmount);
+            return { rawSubtotal, discountAmount, finalTotal };
+        }
+
+        function updateCartUI() {
+            try { localStorage.setItem('elyra-cart', JSON.stringify(cart)); } catch (e) {}
+            const badge = document.getElementById('cart-badge');
+            const container = document.getElementById('cart-items-container');
+            const subtotalEl = document.getElementById('cart-subtotal');
+            const checkoutBtn = document.getElementById('checkout-btn');
+            const discountRow = document.getElementById('discount-row');
+            const discountAmtEl = document.getElementById('cart-discount-amount');
+            const tabbyPreviewEl = document.getElementById('tabby-installment-preview');
+
+            const totalItems = cart.reduce((sum, item) => sum + item.qty, 0);
+            const { discountAmount, finalTotal } = getCartTotals();
+
+            badge.textContent = totalItems;
+            subtotalEl.textContent = `$${finalTotal.toFixed(2)}`;
+            tabbyPreviewEl.textContent = `$${(finalTotal / 4).toFixed(2)}`;
+            checkoutBtn.disabled = cart.length === 0;
+
+            if (promoDiscount > 0 && cart.length > 0) {
+                discountRow.classList.remove('hidden');
+                discountRow.classList.add('flex');
+                discountAmtEl.textContent = `-$${discountAmount.toFixed(2)}`;
+            } else {
+                discountRow.classList.add('hidden');
+                discountRow.classList.remove('flex');
+            }
+
+            if (cart.length === 0) {
+                container.innerHTML = `
+                    <div class="h-full flex flex-col items-center justify-center text-center py-12">
+                        <div class="w-16 h-16 rounded-full bg-blush-100 border border-gold/40 flex items-center justify-center text-burgundy/60 mb-4">
+                            <i data-lucide="flower-2" class="w-8 h-8 stroke-[1.4]"></i>
+                        </div>
+                        <p class="font-serif text-xl text-burgundy">Your luxury bag is empty</p>
+                        <p class="text-xs text-burgundy/65 mt-1 max-w-xs">Explore our handcrafted bouquets and illuminated hatboxes to create a memorable moment.</p>
+                    </div>
+                `;
+            } else {
+                container.innerHTML = cart.map((item, idx) => `
+                    <div class="flex gap-3.5 p-3.5 rounded-2xl bg-white border border-gold/30 shadow-sm">
+                        <img src="${item.image}" alt="${item.name}" class="w-20 h-24 rounded-xl object-cover border border-blush-200">
+                        <div class="flex-1 flex flex-col justify-between">
+                            <div>
+                                <h4 class="font-serif font-semibold text-base text-[#3A121C] leading-tight">${item.name}</h4>
+                                <p class="text-xs text-burgundy font-medium mt-0.5">$${item.price.toFixed(2)}</p>
+                                ${item.note ? `<p class="text-[11px] italic text-gold-dark mt-1 bg-blush-50 px-2 py-0.5 rounded">Note: "${escapeHTML(item.note)}"</p>` : ''}
+                            </div>
+                            <div class="flex items-center justify-between mt-2">
+                                <div class="inline-flex items-center rounded-full border border-blush-300 bg-blush-50">
+                                    <button onclick="updateQuantity(${idx}, -1)" class="px-2.5 py-0.5 text-xs font-bold text-burgundy hover:bg-blush-200 rounded-l-full">-</button>
+                                    <span class="px-2.5 text-xs font-semibold text-[#3A121C]">${item.qty}</span>
+                                    <button onclick="updateQuantity(${idx}, 1)" class="px-2.5 py-0.5 text-xs font-bold text-burgundy hover:bg-blush-200 rounded-r-full">+</button>
+                                </div>
+                                <button onclick="updateQuantity(${idx}, -${item.qty})" class="text-[11px] text-burgundy/60 hover:text-burgundy underline">Remove</button>
+                            </div>
+                        </div>
+                    </div>
+                `).join('');
+            }
+            lucide.createIcons();
+        }
+
+        function toggleCartDrawer() {
+            const drawer = document.getElementById('cart-drawer');
+            const backdrop = document.getElementById('cart-drawer-backdrop');
+            const isClosed = drawer.classList.contains('translate-x-full');
+
+            if (isClosed) {
+                backdrop.classList.remove('hidden');
+                setTimeout(() => backdrop.classList.remove('opacity-0'), 10);
+                drawer.classList.remove('translate-x-full');
+            } else {
+                drawer.classList.add('translate-x-full');
+                backdrop.classList.add('opacity-0');
+                setTimeout(() => backdrop.classList.add('hidden'), 300);
+            }
+        }
+
+        // 6B. Advanced Multi-Payment Checkout Modal Logic
+        function openCheckoutModal() {
+            toggleCartDrawer();
+            const { finalTotal } = getCartTotals();
+            document.getElementById('modal-tabby-amount').textContent = `$${(finalTotal / 4).toFixed(2)} / month`;
+            document.getElementById('confirm-order-btn-text').textContent = `Complete Order • $${finalTotal.toFixed(2)}`;
+            
+            const today = new Date().toISOString().split('T')[0];
+            const dateEl = document.getElementById('chk-date'); dateEl.min = today; dateEl.value = today;
+
+            const modal = document.getElementById('checkout-modal');
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+            selectPaymentMethod(selectedPayment);
+        }
+
+        function closeCheckoutModal() {
+            const modal = document.getElementById('checkout-modal');
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+        }
+
+        function selectPaymentMethod(method) {
+            selectedPayment = method;
+            const { finalTotal } = getCartTotals();
+            const installment = (finalTotal / 4).toFixed(2);
+            const panel = document.getElementById('payment-details-panel');
+
+            document.querySelectorAll('.pay-opt-btn').forEach(btn => {
+                if (btn.dataset.pay === method) {
+                    btn.className = btn.className.replace('border border-gold/40 bg-white', 'border-2 border-burgundy bg-blush-100/80');
+                } else {
+                    btn.className = btn.className.replace('border-2 border-burgundy bg-blush-100/80', 'border border-gold/40 bg-white');
+                }
+            });
+
+            if (method === 'card') {
+                panel.innerHTML = `
+                    <p class="text-xs font-semibold text-burgundy">Enter Card Details (3D Secure Protected)</p>
+                    <input type="text" placeholder="Card Number • 4532 •••• •••• 8890" class="w-full px-3.5 py-2.5 rounded-xl bg-white border border-gold/40 text-xs focus:outline-none">
+                    <div class="grid grid-cols-2 gap-3">
+                        <input type="text" placeholder="MM / YY" class="px-3.5 py-2.5 rounded-xl bg-white border border-gold/40 text-xs focus:outline-none">
+                        <input type="text" placeholder="CVC" class="px-3.5 py-2.5 rounded-xl bg-white border border-gold/40 text-xs focus:outline-none">
+                    </div>
+                `;
+            } else if (method === 'tabby') {
+                panel.innerHTML = `
+                    <div class="flex items-center justify-between">
+                        <span class="text-xs font-bold text-[#0B3B2D]">Tabby 0% Interest Split Plan</span>
+                        <span class="text-[10px] bg-[#E8FFF6] text-[#0B3B2D] px-2 py-0.5 rounded-full font-semibold">No Late Fees</span>
+                    </div>
+                    <div class="grid grid-cols-4 gap-2 text-center pt-1">
+                        <div class="p-2 rounded-xl bg-white border border-gold/30"><p class="text-[10px] text-burgundy/70">Today</p><p class="text-xs font-bold text-burgundy">$${installment}</p></div>
+                        <div class="p-2 rounded-xl bg-white border border-gold/30"><p class="text-[10px] text-burgundy/70">Month 2</p><p class="text-xs font-bold text-burgundy">$${installment}</p></div>
+                        <div class="p-2 rounded-xl bg-white border border-gold/30"><p class="text-[10px] text-burgundy/70">Month 3</p><p class="text-xs font-bold text-burgundy">$${installment}</p></div>
+                        <div class="p-2 rounded-xl bg-white border border-gold/30"><p class="text-[10px] text-burgundy/70">Month 4</p><p class="text-xs font-bold text-burgundy">$${installment}</p></div>
+                    </div>
+                `;
+            } else if (method === 'applepay') {
+                panel.innerHTML = `
+                    <p class="text-xs font-semibold text-[#3A121C]">1-Click Digital Wallet Express</p>
+                    <p class="text-[11px] text-burgundy/75">Authenticate seamlessly with Face ID, Touch ID, or Google Pay upon clicking Complete Order.</p>
+                `;
+            } else if (method === 'paypal') {
+                panel.innerHTML = `
+                    <p class="text-xs font-semibold text-[#003087]">PayPal Encrypted Checkout</p>
+                    <p class="text-[11px] text-burgundy/75">You will be securely connected to your PayPal balance or linked bank account.</p>
+                `;
+            } else if (method === 'cod') {
+                panel.innerHTML = `
+                    <p class="text-xs font-semibold text-burgundy">White-Glove Cash / Card on Delivery</p>
+                    <p class="text-[11px] text-burgundy/75">Pay in cash or via wireless card terminal when our courier delivers your arrangement.</p>
+                `;
+            }
+        }
+
+        function completeLuxuryOrder() {
+            const name = document.getElementById('chk-name').value.trim();
+            const phone = document.getElementById('chk-phone').value.trim();
+            const address = document.getElementById('chk-address').value.trim();
+            if (cart.length === 0) { showToast('Your bag is empty'); return false; }
+            if (name.length < 2) { showToast('Please enter the recipient name'); return false; }
+            if (!/^\+?[0-9 ()-]{8,}$/.test(phone)) { showToast('Please enter a valid phone number'); return false; }
+            if (address.length < 6) { showToast('Please enter the delivery address'); return false; }
+            const orderNum = 'EB-' + Math.floor(100000 + Math.random() * 900000);
+            const body = document.getElementById('checkout-body');
+            window.__chkTemplate = window.__chkTemplate || body.innerHTML;
+            body.innerHTML = `
+                <div class="text-center py-6 space-y-4">
+                    <div class="w-16 h-16 rounded-full bg-blush-100 border-2 border-gold flex items-center justify-center mx-auto text-burgundy">
+                        <i data-lucide="check" class="w-8 h-8"></i>
+                    </div>
+                    <span class="text-[11px] uppercase tracking-[0.25em] text-gold-dark font-bold">Order Confirmed • ${orderNum}</span>
+                    <h4 class="font-serif text-3xl font-bold text-[#3A121C]">Thank You for Choosing Elyra Blooms ♡</h4>
+                    <p class="text-xs sm:text-sm text-[#5C2433] max-w-md mx-auto">
+                        Our master florists are now handcrafting your roses with love. A live chilled-courier tracking link has been sent to your phone.
+                    </p>
+                    <button onclick="resetAfterOrder()" class="mt-4 px-8 py-3 rounded-full bg-burgundy text-white text-xs font-semibold tracking-wider uppercase shadow-md">
+                        Continue Exploring
+                    </button>
+                </div>
+            `;
+            lucide.createIcons();
+            cart = [];
+            promoDiscount = 0;
+            updateCartUI();
+        }
+
+        function resetAfterOrder() {
+            closeCheckoutModal();
+            if (window.__chkTemplate) { document.getElementById('checkout-body').innerHTML = window.__chkTemplate; selectPaymentMethod('card'); }
+        }
+
+        function toggleAccountModal() {
+            const modal = document.getElementById('account-modal');
+            modal.classList.toggle('hidden');
+            modal.classList.toggle('flex');
+        }
+
+        function togglePetals() {
+            petalsActive = !petalsActive;
+            const container = document.getElementById('petals-container');
+            container.style.display = petalsActive ? 'block' : 'none';
+            showToast(petalsActive ? 'Ambient rose petals enabled ✨' : 'Ambient rose petals paused');
+        }
+
+        // 7. Quick-View Modal with Custom Gift Note
+        function openQuickView(productId) {
+            const product = products.find(p => p.id === productId);
+            if (!product) return;
+            const modal = document.getElementById('quickview-modal');
+            const content = document.getElementById('quickview-content');
+
+            content.innerHTML = `
+                <div class="relative h-72 md:h-full bg-blush-100">
+                    <img src="${product.image}" alt="${product.name}" class="w-full h-full object-cover">
+                    <span class="absolute bottom-3 left-3 bg-[#FCE7EC]/90 backdrop-blur-md border border-gold/50 px-3 py-1 rounded-full text-[10px] tracking-widest uppercase text-burgundy font-semibold">
+                        ${product.category}
+                    </span>
+                </div>
+                <div class="p-6 sm:p-8 flex flex-col justify-between">
+                    <div>
+                        <p class="text-[11px] uppercase tracking-[0.22em] text-gold-dark font-semibold">${product.stems}</p>
+                        <h3 class="font-serif text-2xl sm:text-3xl font-bold text-[#3A121C] mt-1">${product.name}</h3>
+                        <p class="text-xl font-semibold text-burgundy mt-2">$${product.price.toFixed(2)}</p>
+                        <p class="text-xs sm:text-sm text-[#5C2433] leading-relaxed mt-3">${product.description}</p>
+                        
+                        <div class="mt-5">
+                            <label class="block text-xs font-semibold text-burgundy uppercase tracking-wider mb-1.5">
+                                Complimentary Wax-Sealed Gift Note (Optional)
+                            </label>
+                            <textarea 
+                                id="gift-note-input" 
+                                rows="2" 
+                                placeholder="Write your heartfelt message here..." 
+                                class="w-full rounded-2xl bg-blush-50 border border-gold/40 p-3 text-xs focus:outline-none focus:border-burgundy"
+                            ></textarea>
+                        </div>
+                    </div>
+
+                    <button 
+                        onclick="addWithNote(${product.id})"
+                        class="mt-6 w-full py-3.5 rounded-full bg-burgundy hover:bg-burgundy-light text-white text-sm font-medium tracking-wide shadow-lg transition-all flex items-center justify-center gap-2"
+                    >
+                        <span>Add to Bag with Gift Note</span>
+                        <span>♡</span>
+                    </button>
+                </div>
+            `;
+
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+        }
+
+        function addWithNote(productId) {
+            const note = document.getElementById('gift-note-input').value.trim();
+            addToCart(productId, note);
+            closeQuickView();
+        }
+
+        function closeQuickView() {
+            const modal = document.getElementById('quickview-modal');
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+        }
+
+        // 8. Search Modal Logic
+        function toggleSearchModal() {
+            const modal = document.getElementById('search-modal');
+            const isHidden = modal.classList.contains('hidden');
+            if (isHidden) {
+                modal.classList.remove('hidden');
+                modal.classList.add('flex');
+                document.getElementById('search-input').focus();
+                handleSearch('');
+            } else {
+                modal.classList.add('hidden');
+                modal.classList.remove('flex');
+            }
+        }
+
+        function handleSearch(query) {
+            const resultsContainer = document.getElementById('search-results');
+            const q = query.toLowerCase().trim();
+            const matches = products.filter(p => 
+                p.name.toLowerCase().includes(q) || 
+                p.category.toLowerCase().includes(q) ||
+                p.description.toLowerCase().includes(q)
+            );
+
+            resultsContainer.innerHTML = matches.map(p => `
+                <div onclick="toggleSearchModal(); openQuickView(${p.id})" class="flex items-center justify-between p-2.5 rounded-2xl hover:bg-blush-100 cursor-pointer transition-colors">
+                    <div class="flex items-center gap-3">
+                        <img src="${p.image}" class="w-11 h-11 rounded-xl object-cover border border-gold/30">
+                        <div>
+                            <p class="font-serif font-semibold text-sm text-[#3A121C]">${p.name}</p>
+                            <p class="text-[11px] text-burgundy/70">${p.category}</p>
+                        </div>
+                    </div>
+                    <span class="text-xs font-semibold text-burgundy">$${p.price.toFixed(2)}</span>
+                </div>
+            `).join('');
+        }
+
+        // 9. Mobile Menu & Toast Notification
+        function toggleMobileMenu() {
+            document.getElementById('mobile-menu').classList.toggle('hidden');
+        }
+
+        let toastTimeout;
+        function showToast(message) {
+            const toast = document.getElementById('toast-notification');
+            const msgEl = document.getElementById('toast-message');
+            msgEl.textContent = message;
+
+            toast.classList.remove('opacity-0', 'translate-y-4');
+            clearTimeout(toastTimeout);
+            toastTimeout = setTimeout(() => {
+                toast.classList.add('opacity-0', 'translate-y-4');
+            }, 3000);
+        }
+
+        // 10. Subtle Ambient Floating Rose Petals Generator
+        function createFloatingPetals() {
+            const container = document.getElementById('petals-container');
+            const petalCount = 9;
+
+            for (let i = 0; i < petalCount; i++) {
+                const petal = document.createElement('div');
+                petal.className = 'petal';
+                const left = Math.random() * 100;
+                const duration = 14 + Math.random() * 14;
+                const delay = Math.random() * 12;
+                const size = 12 + Math.random() * 10;
+
+                petal.style.left = `${left}vw`;
+                petal.style.animationDuration = `${duration}s`;
+                petal.style.animationDelay = `${delay}s`;
+                petal.innerHTML = `
+                    <svg width="${size}" height="${size}" viewBox="0 0 24 24" fill="none">
+                        <path d="M12 2C7 6 4 12 8 18C11 22 17 21 19 16C21 11 17 5 12 2Z" fill="#F2A6B8" fill-opacity="0.45"/>
+                    </svg>
+                `;
+                container.appendChild(petal);
+            }
+        }
+    </script>
+    <script src="script.js"></script>
+</body>
+</html>
